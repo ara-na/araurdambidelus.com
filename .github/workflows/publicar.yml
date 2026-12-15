@@ -1,0 +1,53 @@
+name: Publicar araurdambidelus.com
+
+# Se publica al cambiar este repositorio, una vez al día (para recoger novedades de los juegos)
+# y a mano desde la pestaña Actions.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Web pública
+        uses: actions/checkout@v4
+      - name: Juegos de clase (ara-na/juegos)
+        uses: actions/checkout@v4
+        with:
+          repository: ara-na/juegos
+          path: _juegos
+      - name: Montar la web
+        run: |
+          mkdir -p _out
+          cp -r site/. _out/
+          mkdir -p _out/ajugar
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'README.md' _juegos/ _out/ajugar/
+          # Capa pública por encima de los juegos
+          rsync -a --exclude 'README.md' site/ajugar-publico/ _out/ajugar/
+          rm -rf _out/ajugar-publico
+          touch _out/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

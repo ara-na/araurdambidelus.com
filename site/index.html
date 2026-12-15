@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ara Urdambidelus</title>
+<!-- Página provisional: sin indexar hasta aplicar el manual de estilo corporativo -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Ara Urdambidelus · Profesora de español · Diseño de experiencias de aprendizaje">
+<style>
+  /* Estilo neutro provisional. Se sustituirá por el manual de estilo corporativo de Ara. */
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;color:#111;background:#fff}
+  main{max-width:40rem;margin:0 auto;padding:3rem 1.5rem}
+  nav[role=tablist]{display:flex;gap:.5rem;margin-bottom:2.5rem}
+  nav button{font:inherit;padding:.25rem .6rem;border:1px solid #111;background:#fff;cursor:pointer}
+  nav button[aria-selected=true]{background:#111;color:#fff}
+  h1{font-size:2rem;margin:0 0 .25rem}
+  .sub{margin:0 0 2rem}
+  ul{padding-left:1.2rem}
+  a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+  <nav role="tablist" aria-label="Idioma · Språk · Language">
+    <button role="tab" data-l="es" aria-selected="true">ES</button>
+    <button role="tab" data-l="sv" aria-selected="false">SV</button>
+    <button role="tab" data-l="en" aria-selected="false">EN</button>
+  </nav>
+  <h1>Ara Urdambidelus</h1>
+  <p class="sub" data-k="sub"></p>
+  <p data-k="intro"></p>
+  <ul>
+    <li><a href="/ajugar/" data-k="ajugar"></a></li>
+    <li><a href="mailto:info@araurdambidelus.com">info@araurdambidelus.com</a></li>
+  </ul>
+</main>
+<script>
+const T={
+  es:{sub:"Profesora de español · Diseño de experiencias de aprendizaje",intro:"Web en construcción.",ajugar:"¡A jugar! — juegos y retos para practicar español"},
+  sv:{sub:"Spansklärare · Design av lärupplevelser",intro:"Webbplatsen är under uppbyggnad.",ajugar:"¡A jugar! — spel och utmaningar för att öva spanska"},
+  en:{sub:"Spanish teacher · Learning experience design",intro:"Website under construction.",ajugar:"¡A jugar! — games and challenges to practise Spanish"}
+};
+function setL(l){
+  if(!T[l]) l="es";
+  document.documentElement.lang=l;
+  document.querySelectorAll("[data-k]").forEach(e=>e.textContent=T[l][e.dataset.k]);
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.l===l));
+  try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>setL(b.dataset.l));
+let saved=null; try{saved=localStorage.getItem("lang")}catch(e){}
+setL(saved || (navigator.language||"es").slice(0,2));
+</script>
+</body>
+</html>
