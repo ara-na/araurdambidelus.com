@@ -3,54 +3,219 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ara Urdambidelus</title>
-<!-- Página provisional: sin indexar hasta aplicar el manual de estilo corporativo -->
+<title>Ara Urdambidelus · Aprendizaje, diseño y proceso creativo</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Ara Urdambidelus · Profesora de español · Diseño de experiencias de aprendizaje">
-<style>
-  /* Estilo neutro provisional. Se sustituirá por el manual de estilo corporativo de Ara. */
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5;color:#111;background:#fff}
-  main{max-width:40rem;margin:0 auto;padding:3rem 1.5rem}
-  nav[role=tablist]{display:flex;gap:.5rem;margin-bottom:2.5rem}
-  nav button{font:inherit;padding:.25rem .6rem;border:1px solid #111;background:#fff;cursor:pointer}
-  nav button[aria-selected=true]{background:#111;color:#fff}
-  h1{font-size:2rem;margin:0 0 .25rem}
-  .sub{margin:0 0 2rem}
-  ul{padding-left:1.2rem}
-  a{color:inherit}
-</style>
+<meta name="description" content="Ara Urdambidelus · Profesora de español y diseñadora de experiencias de aprendizaje.">
+<meta property="og:title" content="Ara Urdambidelus">
+<meta property="og:description" content="El proceso creativo que genera aprendizaje.">
+<meta property="og:image" content="https://araurdambidelus.com/assets/img/apertura-1600.webp">
+<meta property="og:url" content="https://araurdambidelus.com/">
+<link rel="preload" href="/assets/fonts/museo-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/andada-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/corporativo.css">
 </head>
 <body>
-<main>
-  <nav role="tablist" aria-label="Idioma · Språk · Language">
-    <button role="tab" data-l="es" aria-selected="true">ES</button>
-    <button role="tab" data-l="sv" aria-selected="false">SV</button>
-    <button role="tab" data-l="en" aria-selected="false">EN</button>
-  </nav>
-  <h1>Ara Urdambidelus</h1>
-  <p class="sub" data-k="sub"></p>
-  <p data-k="intro"></p>
-  <ul>
-    <li><a href="/ajugar/" data-k="ajugar"></a></li>
-    <li><a href="mailto:info@araurdambidelus.com">info@araurdambidelus.com</a></li>
-  </ul>
+<a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">ARA URDAMBIDELUS</a>
+    <div class="right">
+      <nav class="main" id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#perfil" data-t="nav1">Perfil</a></li>
+          <li><a href="#enfoque" data-t="nav2">Enfoque</a></li>
+          <li><a href="#proyectos" data-t="nav3">Proyectos</a></li>
+          <li><a href="#contacto" data-t="nav4">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="Idioma · Språk · Language">
+        <button data-l="es" aria-pressed="true">ES</button><button data-l="sv" aria-pressed="false">SV</button><button data-l="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" data-t="menu">Menú</button>
+    </div>
+  </div>
+</header>
+
+<div class="spine" aria-hidden="true"><span>ARA URDAMBIDELUS</span><small>portfolio</small></div>
+
+<main id="main">
+  <!-- 01 Apertura -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="label"><b>01</b><span data-t="k1">Aprendizaje · diseño · proceso</span></p>
+        <h1 data-t="h1" data-html>El proceso creativo que <em>genera aprendizaje</em>.</h1>
+        <p class="lead" data-t="lead">Profesora de español y diseñadora de experiencias de aprendizaje. En el aula, en el barro o en el papel, mi método es el mismo: explorar el material, equivocarme con atención y volver a empezar.</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="/assets/img/apertura-1600.webp" srcset="/assets/img/apertura-800.webp 800w, /assets/img/apertura-1600.webp 1600w" sizes="(max-width:720px) 100vw, 40vw" alt="" data-ta="a1" width="1600" height="2133">
+        <figcaption><i>Material Exploration</i><span data-t="c1">Gres con chamota y helecho, luz natural.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 02 Perfil -->
+  <section class="profile" id="perfil">
+    <div class="wrap">
+      <figure>
+        <img src="/assets/img/origen-800.webp" srcset="/assets/img/origen-800.webp 800w, /assets/img/origen-1600.webp 1600w" sizes="(max-width:720px) 72vw, 30vw" alt="" data-ta="a2" loading="lazy" width="1600" height="1600">
+        <figcaption data-t="c2">Uno de mis primeros dibujos, conservado por mi madre.</figcaption>
+      </figure>
+      <div class="txt">
+        <p class="label"><b>02</b><span data-t="k2">Perfil</span></p>
+        <h2 data-t="h2">Imaginar algo y darle forma.</h2>
+        <p class="lead" data-t="p2a">¿Qué hacías de pequeña cuando nadie te decía qué hacer? Yo inventaba historias. Y en los años 80 descubrí que también podía construirlas: aprendí a programar con Logo y BASIC.</p>
+        <p data-t="p2b">Desde entonces me muevo en las humanidades con un pie en la creatividad y otro en la tecnología. Pasé por el diseño gráfico y hoy enseño español en Suecia.</p>
+        <a class="more" href="https://www.linkedin.com/in/ara-urdan/" rel="noopener" data-t="more2">Trayectoria completa en LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Proyectos -->
+  <section class="projects" id="proyectos">
+    <div class="wrap">
+      <div class="projects-head">
+        <div>
+          <p class="label"><b>03</b><span data-t="k3">Proyectos</span></p>
+          <h2 data-t="h3">Una misma manera de aprender, en materiales distintos.</h2>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="proj">
+          <a href="/ajugar/">
+            <div class="img shot"><img src="/assets/img/ajugar-800.webp" srcset="/assets/img/ajugar-800.webp 800w, /assets/img/ajugar-1600.webp 1600w" sizes="(max-width:720px) 90vw, 45vw" alt="" data-ta="a3" loading="lazy" width="1600" height="1125"></div>
+            <div class="meta"><span class="n">01</span><div><span class="tag" data-t="t31">Diseño de experiencias de aprendizaje · Español</span><h3>¡A jugar!</h3><p data-t="d31">Una web de juegos para aprender español que nació en mi aula y hoy es también de mis alumnos: la probaron, la criticaron y uno de ellos dibujó a su mascota.</p></div></div>
+          </a>
+        </article>
+        <article class="proj">
+          <div class="proj-in">
+            <div class="img"><img src="/assets/img/pyp-800.webp" srcset="/assets/img/pyp-800.webp 800w, /assets/img/pyp-1600.webp 1600w" sizes="(max-width:720px) 90vw, 45vw" alt="" data-ta="a4" loading="lazy" width="1600" height="2133"></div>
+            <div class="meta"><span class="n">02</span><div><span class="tag">IB PYP</span><h3>Creative Arts &amp; Inquiry</h3><p data-t="d32">Papel continuo, platos dibujados y muchas manos. En mis clases de arte del PYP el material plantea la pregunta y los niños investigan la respuesta.</p></div></div>
+          </div>
+        </article>
+        <article class="proj">
+          <div class="proj-in">
+            <div class="img"><img src="/assets/img/ceramica-800.webp" srcset="/assets/img/ceramica-800.webp 800w, /assets/img/ceramica-1600.webp 1600w" sizes="(max-width:720px) 90vw, 45vw" alt="" data-ta="a5" loading="lazy" width="1600" height="2133"></div>
+            <div class="meta"><span class="n">03</span><div><span class="tag" data-t="t33">Cerámica y diseño</span><h3>Material Exploration</h3><p data-t="d33">Barro, esmalte, fuego y algún error afortunado. La cerámica como una forma de pensar con las manos.</p></div></div>
+          </div>
+        </article>
+        <article class="proj">
+          <div class="proj-in">
+            <div class="img"><img src="/assets/img/collages-800.webp" srcset="/assets/img/collages-800.webp 800w, /assets/img/collages-1600.webp 1600w" sizes="(max-width:720px) 90vw, 45vw" alt="" data-ta="a6" loading="lazy" width="1600" height="2133"></div>
+            <div class="meta"><span class="n">04</span><div><span class="tag" data-t="t34">Práctica diaria · Collage</span><h3 data-t="h34">100 días, 100 collages</h3><p data-t="d34">Un verano, un cuaderno, un collage al día. Cien días practicando la atención: recortar, mirar, componer, soltar.</p></div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Enfoque -->
+  <section class="approach" id="enfoque">
+    <div class="wrap">
+      <div class="intro">
+        <p class="label"><b>04</b><span data-t="k4">Enfoque pedagógico</span></p>
+        <h2 data-t="h4">Más que dirigir, acompaño.</h2>
+        <figure>
+          <img src="/assets/img/proceso-800.webp" srcset="/assets/img/proceso-800.webp 800w, /assets/img/proceso-1600.webp 1600w" sizes="(max-width:720px) 100vw, 35vw" alt="" data-ta="a7" loading="lazy" width="1600" height="2133">
+          <figcaption data-t="c4">Antes de que llegue nadie: el espacio también se diseña.</figcaption>
+        </figure>
+      </div>
+      <ol>
+        <li><div><h3 data-t="e1h">Aprendizaje dialógico</h3><p data-t="e1p">Pregunto, escucho y ajustamos el camino juntos. Diseño experiencias que los alumnos pueden recorrer de forma autónoma.</p></div></li>
+        <li><div><h3 data-t="e2h">Diseñar, probar, escuchar, rediseñar</h3><p data-t="e2p">Cada recurso pasa por el aula antes de darse por terminado. Lo que dicen los alumnos cambia el diseño.</p></div></li>
+        <li><div><h3 data-t="e3h">Un proyecto que también es suyo</h3><p data-t="e3p">La guía de ¡A jugar!, Fresca, es el diseño de un alumno. La autoría compartida es parte del aprendizaje.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 05 Contacto -->
+  <section class="contact" id="contacto">
+    <figure class="band">
+      <img src="/assets/img/cierre-1600.webp" srcset="/assets/img/cierre-800.webp 800w, /assets/img/cierre-1600.webp 1600w" sizes="100vw" alt="" data-ta="a8" loading="lazy" width="1600" height="1067">
+      <figcaption data-t="c5">Amapolas: frágiles y resistentes.</figcaption>
+    </figure>
+    <div class="wrap">
+      <div class="txt">
+        <p class="label"><b>05</b><span data-t="k5">Contacto</span></p>
+        <h2 data-t="h5">¿Diseñamos algo juntos?</h2>
+        <p class="lead" data-t="p5">Colaboraciones con centros educativos, proyectos de diseño de experiencias de aprendizaje o simplemente una conversación.</p>
+        <a class="btn" href="mailto:info@araurdambidelus.com" data-t="b5">Escríbeme</a>
+      </div>
+      <div class="links">
+        <ul>
+          <li><small>E-mail</small><a href="mailto:info@araurdambidelus.com">info@araurdambidelus.com</a></li>
+          <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/ara-urdan/" rel="noopener">ara-urdan</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ara Urdambidelus</span>
+    <span data-t="f1" data-html>Tipografía: Museo, de <a href="https://www.exljbris.com" rel="noopener">exljbris</a> · Andada Pro, de Huerta Tipográfica</span>
+  </div>
+</footer>
+
 <script>
 const T={
-  es:{sub:"Profesora de español · Diseño de experiencias de aprendizaje",intro:"Web en construcción.",ajugar:"¡A jugar! — juegos y retos para practicar español"},
-  sv:{sub:"Spansklärare · Design av lärupplevelser",intro:"Webbplatsen är under uppbyggnad.",ajugar:"¡A jugar! — spel och utmaningar för att öva spanska"},
-  en:{sub:"Spanish teacher · Learning experience design",intro:"Website under construction.",ajugar:"¡A jugar! — games and challenges to practise Spanish"}
+ es:{},
+ sv:{skip:"Hoppa till innehållet",nav1:"Profil",nav2:"Förhållningssätt",nav3:"Projekt",nav4:"Kontakt",menu:"Meny",
+  k1:"Lärande · design · process",h1:"Den kreativa processen som <em>skapar lärande</em>.",
+  lead:"Spansklärare och designer av lärupplevelser. I klassrummet, i leran eller på papperet är min metod densamma: utforska materialet, göra fel med uppmärksamhet och börja om.",
+  c1:"Stengods med chamotte och ormbunke, dagsljus.",c2:"En av mina första teckningar, sparad av min mamma.",
+  k2:"Profil",h2:"Föreställa sig något och ge det form.",
+  p2a:"Vad gjorde du som liten när ingen sa åt dig vad du skulle göra? Jag hittade på berättelser. Och på 80-talet upptäckte jag att jag också kunde bygga dem: jag lärde mig programmera i Logo och BASIC.",
+  p2b:"Sedan dess rör jag mig inom humaniora med ena foten i kreativiteten och den andra i tekniken. Jag har arbetat med grafisk design och i dag undervisar jag i spanska i Sverige.",
+  more2:"Hela min bakgrund på LinkedIn",k3:"Projekt",h3:"Samma sätt att lära, i olika material.",
+  t31:"Design av lärupplevelser · Spanska",d31:"En webbplats med spel för att lära sig spanska som föddes i mitt klassrum och i dag också är elevernas: de testade den, kritiserade den och en av dem ritade dess maskot.",
+  d32:"Rullpapper, ritade tallrikar och många händer. På mina bildlektioner i PYP ställer materialet frågan och barnen undersöker svaret.",
+  t33:"Keramik och design",d33:"Lera, glasyr, eld och ett och annat lyckligt misstag. Keramik som ett sätt att tänka med händerna.",
+  t34:"Daglig praktik · Collage",h34:"100 dagar, 100 collage",d34:"En sommar, en skissbok, ett collage om dagen. Hundra dagar av att öva uppmärksamhet: klippa, titta, komponera, släppa taget.",
+  k4:"Pedagogiskt förhållningssätt",h4:"I stället för att styra går jag bredvid.",c4:"Innan någon kommer: även rummet designas.",
+  e1h:"Dialogiskt lärande",e1p:"Jag frågar, lyssnar och tillsammans justerar vi vägen. Jag designar upplevelser som eleverna kan utforska på egen hand.",
+  e2h:"Designa, testa, lyssna, designa om",e2p:"Varje resurs testas i klassrummet innan den är klar. Det eleverna säger förändrar designen.",
+  e3h:"Ett projekt som också är deras",e3p:"Guiden i ¡A jugar!, Fresca, är designad av en elev. Delat upphovsskap är en del av lärandet.",
+  c5:"Vallmo: sköra och motståndskraftiga.",k5:"Kontakt",h5:"Ska vi designa något tillsammans?",
+  p5:"Samarbeten med skolor, projekt inom design av lärupplevelser eller bara ett samtal.",b5:"Skriv till mig",
+  f1:'Typsnitt: Museo, av <a href="https://www.exljbris.com" rel="noopener">exljbris</a> · Andada Pro, av Huerta Tipográfica'},
+ en:{skip:"Skip to content",nav1:"Profile",nav2:"Approach",nav3:"Projects",nav4:"Contact",menu:"Menu",
+  k1:"Learning · design · process",h1:"The creative process that <em>generates learning</em>.",
+  lead:"Spanish teacher and learning experience designer. In the classroom, in clay or on paper, my method is the same: explore the material, make mistakes attentively and begin again.",
+  c1:"Stoneware with grog and fern, natural light.",c2:"One of my first drawings, kept by my mother.",
+  k2:"Profile",h2:"Imagining something and giving it shape.",
+  p2a:"What did you do as a child when nobody was telling you what to do? I made up stories. And in the 1980s I discovered I could build them too: I learned to program in Logo and BASIC.",
+  p2b:"Since then I have moved through the humanities with one foot in creativity and the other in technology. I worked in graphic design, and today I teach Spanish in Sweden.",
+  more2:"Full background on LinkedIn",k3:"Projects",h3:"One way of learning, in different materials.",
+  t31:"Learning experience design · Spanish",d31:"A website of games for learning Spanish that was born in my classroom and now belongs to my students too: they tested it, critiqued it, and one of them drew its mascot.",
+  d32:"Rolls of paper, drawn plates and many hands. In my PYP art classes the material asks the question and the children investigate the answer.",
+  t33:"Ceramics and design",d33:"Clay, glaze, fire and the occasional lucky mistake. Ceramics as a way of thinking with the hands.",
+  t34:"Daily practice · Collage",h34:"100 days, 100 collages",d34:"One summer, one sketchbook, one collage a day. A hundred days of practising attention: cut, look, compose, let go.",
+  k4:"Pedagogical approach",h4:"Rather than directing, I walk alongside.",c4:"Before anyone arrives: the space is designed too.",
+  e1h:"Dialogic learning",e1p:"I ask, I listen, and together we adjust the path. I design experiences that students can explore on their own.",
+  e2h:"Design, test, listen, redesign",e2p:"Every resource goes through the classroom before it is finished. What students say changes the design.",
+  e3h:"A project that is theirs too",e3p:"Fresca, the guide of ¡A jugar!, was designed by a student. Shared authorship is part of learning.",
+  c5:"Poppies: fragile and resilient.",k5:"Contact",h5:"Shall we design something together?",
+  p5:"Collaborations with schools, learning experience design projects, or simply a conversation.",b5:"Write to me",
+  f1:'Typefaces: Museo, by <a href="https://www.exljbris.com" rel="noopener">exljbris</a> · Andada Pro, by Huerta Tipográfica'}
 };
+document.querySelectorAll("[data-t]").forEach(e=>{T.es[e.dataset.t]=e.hasAttribute("data-html")?e.innerHTML:e.textContent});
+const titles={es:document.title,sv:"Ara Urdambidelus · Lärande, design och kreativ process",en:"Ara Urdambidelus · Learning, design and creative process"};
 function setL(l){
-  if(!T[l]) l="es";
-  document.documentElement.lang=l;
-  document.querySelectorAll("[data-k]").forEach(e=>e.textContent=T[l][e.dataset.k]);
-  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.l===l));
+  if(!T[l])l="es";
+  document.documentElement.lang=l;document.title=titles[l];
+  document.querySelectorAll("[data-t]").forEach(e=>{const v=T[l][e.dataset.t];if(v==null)return;e.hasAttribute("data-html")?e.innerHTML=v:e.textContent=v});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
   try{localStorage.setItem("lang",l)}catch(e){}
 }
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>setL(b.dataset.l));
-let saved=null; try{saved=localStorage.getItem("lang")}catch(e){}
-setL(saved || (navigator.language||"es").slice(0,2));
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setL(b.dataset.l));
+const mb=document.getElementById("menuBtn"),nv=document.getElementById("nav");
+mb.onclick=()=>{const o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+nv.querySelectorAll("a").forEach(a=>a.onclick=()=>{nv.classList.remove("open");mb.setAttribute("aria-expanded",false)});
+let s=null;try{s=localStorage.getItem("lang")}catch(e){}
+const q=new URLSearchParams(location.search).get("lang");
+setL(q||s||(navigator.language||"es").slice(0,2));
 </script>
 </body>
 </html>
