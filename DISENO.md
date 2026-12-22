@@ -59,6 +59,7 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 | Enlace «ver más» | `.more` | Museo 500 + flecha → |
 | Botón | `.btn` | Borde de 1 px, se invierte al pasar el ratón. Sin sombras. |
 | Bloque de contacto | `.contact .links` | Lista con líneas y rótulos en versales |
+| Icono de la pestaña | `favicon.ico`, `assets/img/icono-*.png` | «A» en Museo 500, tinta sobre marfil |
 | Hueco de imagen | `.ph` | Rayado gris con texto: indica que falta una foto |
 
 ## 6. Accesibilidad

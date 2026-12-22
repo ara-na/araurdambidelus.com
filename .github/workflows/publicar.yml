@@ -38,6 +38,8 @@ jobs:
           # Capa pública por encima de los juegos
           rsync -a --exclude 'README.md' site/ajugar-publico/ _out/ajugar/
           rm -rf _out/ajugar-publico
+          # Al compartir la versión pública, la dirección y la imagen son las de esta web
+          sed -i '/property="og:/s#https://ara-na.github.io/juegos/#https://araurdambidelus.com/ajugar/#' _out/ajugar/index.html
           touch _out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
