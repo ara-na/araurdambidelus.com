@@ -331,3 +331,4 @@ footer{border-top-color:var(--ink)}
 @media (max-width:720px){
 .p-ajugar .img img{width:82%!important}}
 .i-ceramica img{width:96%!important;height:auto!important;aspect-ratio:auto var(--ar)!important}
+.proj .meta .more{display:inline-block;margin-top:.7rem}
