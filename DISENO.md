@@ -1,5 +1,5 @@
 # Sistema de diseño · zona corporativa (araurdambidelus.com)
-*v1 · 15 dic 2026 · Aprobado por Ara (propuesta de inicio v3).*
+*v2 · 29 dic 2026 · Aprobado por Ara: las fotos dejan de ir en cajas y pasan a ir recortadas («La mano entra en la página»).*
 
 > **Concepto: Nordic editorial.** La zona de juegos invita a participar. La zona corporativa invita a conocer, leer, explorar y conectar.
 > Referencia visual propia: las memorias de cerámica de Ara en la Escuela de Arte de Sevilla (2022-2023).
@@ -9,7 +9,8 @@
 2. **La fotografía es el recurso principal.** Fotos reales de Ara, sin alumnos reconocibles. Si falta una imagen, se deja el hueco marcado (`.ph`) y se pide.
 3. **No se inventan** proyectos, datos biográficos ni resultados.
 4. **Tres idiomas siempre** (ES/SV/EN), con el selector.
-5. **Las tarjetas solo se usan para proyectos.** El resto del contenido va en composición editorial.
+5. **Sin cajas ni tarjetas.** Las fotos van recortadas sobre el marfil, y el contenido, en composición editorial.
+6. **Las manos son el hilo de la página:** manos que muestran un objeto o hacen algo.
 
 ## 2. Color (`:root` en `assets/css/corporativo.css`)
 | Token | Valor | Uso |
@@ -41,8 +42,8 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 
 ## 4. Retícula y espacio
 - 12 columnas, ancho máximo de 1240 px y medianil `--gutter` = clamp(1.25rem → 3.5rem).
-- Secciones con aire: padding vertical clamp(4rem → 8.5rem), separadas por una línea de 1 px en `--mist`.
-- Composición asimétrica: texto en 7 columnas e imagen en 5, o al revés. La retícula de proyectos va desplazada (columnas pares bajadas).
+- Secciones con aire: padding vertical clamp(4rem → 8.5rem), separadas por espacio. Las líneas de 1 px en tinta se reservan para apoyar las fotos.
+- Composición asimétrica: texto en 7 columnas e imagen en 5, o al revés. En proyectos, ¡A jugar! y Creative Arts ocupan todo el ancho; cerámica y collages comparten fila y línea de apoyo (`subgrid`).
 - **Móvil (≤720 px):** se reorganiza, no se encoge. La imagen va primero en la apertura, el menú es plegable, todo en una columna y la firma vertical se oculta.
 
 ## 5. Componentes
@@ -52,8 +53,8 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 | Firma vertical | `.spine` | «ARA URDAMBIDELUS · portfolio», fija a la derecha, solo en escritorio. Tomada de las memorias. |
 | Entradilla | `.lead` | Primer párrafo de cada bloque |
 | Figura con pie | `figure` + `figcaption` (`<i>` = título de la obra) | Pie en Museo 300 gris |
-| Proyecto | `.proj` (+ `.img`, `.meta`, `.n`, `.tag`) | Foto 4:3, número, categoría, título y una frase. Zoom de 2 % al pasar el ratón. |
-| Captura de web | `.img.shot` | Captura sobre fondo `--mist` con margen (para proyectos digitales) |
+| Proyecto | `.proj` (+ `.img`, `.meta`, `.n`, `.tag`) | Foto recortada sobre una línea de 1 px, número, categoría, título y una frase. |
+| Foto a sangre | `.pintando` | Alumnos coloreando: a todo el ancho entre dos líneas de 1 px, con el papel fundido con el marfil |
 | Lista de principios | `.approach ol` | Numeración automática y líneas de 1 px |
 | Enlace de texto | `a` | Subrayado de 1 px en tinta → 2 px fucsia al pasar el ratón |
 | Enlace «ver más» | `.more` | Museo 500 + flecha → |
@@ -67,16 +68,37 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 - Imágenes decorativas con `alt=""`. Las que aportan información llevan descripción en los tres idiomas.
 - Idioma del documento (`lang`) actualizado al cambiar de idioma.
 
-## 7. Fotografía: tratamiento común
-Todas las fotos pasan por `tools/tratamiento_fotos.py` (aprobado por Ara el 15 dic 2026):
-1. Balance de blancos parcial (55 %) hacia un neutro ligeramente cálido, común a todas.
-2. Exposición igualada (mediana de luminancia común).
-3. Curva editorial: sombras levantadas (sin negro puro), luces suaves y un ligero contraste en los medios.
-4. Saturación −12 %.
-5. Sombras con un leve matiz antracita.
+## 7. Fotografía: recorte y tratamiento común
+**Composición: «La mano entra en la página»**
+1. Ninguna mano se corta en el aire: entra desde una línea fina de 1 px o desde el borde de la página.
+2. Recorrido: en la portada el brazo sube desde la izquierda; en el cierre, desde la derecha.
+3. Solo fotos reales de Ara. Ni ilustraciones ni imágenes hechas con IA.
+4. Se pueden ver manos de alumnos, nunca caras ni nombres.
 
-Salida: WebP en 800 y 1600 px (`srcset`). Las capturas de pantalla de webs **no** se tratan.
+**Recorte**
+1. Siempre desde el original, convirtiendo antes el perfil de color del iPhone a sRGB.
+2. Bordes calculados píxel a píxel y color del borde limpio de fondo. Se revisan ampliados sobre magenta: sin motas, halos ni huecos con restos.
+
+**Luz y color** (`tools/tratamiento_recortes.py`)
+1. Blanco de referencia de cada foto llevado a un mismo neutro.
+2. Luz e intensidad de color igualadas en las fotos de las manos de Ara. En las de alumnos solo se ajustan la luz y el color general, sin igualar el tono de piel.
+3. Negros en antracita, luces contenidas y saturación −6 %. En pantallas y papel solo se neutraliza el blanco.
+
+Salida: WebP con transparencia, `width`, `height` y `--ar` (proporción) en cada `<img>` para que nada salte al cargar.
+`tools/tratamiento_fotos.py` queda para fotos rectangulares, como la imagen de compartir.
+
+**Imágenes de la portada**
+| Sección | Archivo | Foto |
+|---|---|---|
+| Apertura | `r-apertura` | Mano con la pieza de gres y el helecho |
+| Perfil | `r-origen` | Mano con el dibujo de 1981 |
+| ¡A jugar! | `r-movil` | Mano jugando en el móvil |
+| Creative Arts & Inquiry | `r-pintando` | Alumnos coloreando la mesa dibujada |
+| Material Exploration | `r-ceramica` | Plato partido |
+| 100 días, 100 collages | `r-cuaderno` | «Squeeze the day» |
+| Enfoque | `r-letras` | Manos con fichas de letras |
+| Contacto | `r-planta` | Mano con la suculenta (reflejada) |
 
 ## 8. Páginas previstas (pendientes de acordar con Ara)
 Perfil · Enfoque pedagógico · Proyectos (¡A jugar!, Creative Arts & Inquiry, Material Exploration, 100 días/100 collages) · Diseño de experiencias de aprendizaje · Recursos y publicaciones (no se publica mientras esté vacía) · Contacto.
-Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos sobre las rocas (inspiración cerámica), las fichas de letras (clases de español), las memorias de la Escuela de Arte y el tatuaje de la amapola.
+Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos sobre las rocas (inspiración cerámica), las memorias de la Escuela de Arte y el tatuaje de la amapola.
