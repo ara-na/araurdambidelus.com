@@ -77,7 +77,8 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 
 **Recorte**
 1. Siempre desde el original, convirtiendo antes el perfil de color del iPhone a sRGB.
-2. Bordes calculados píxel a píxel y color del borde limpio de fondo. Se revisan ampliados sobre magenta: sin motas, halos ni huecos con restos.
+2. Bordes calculados píxel a píxel y color del borde limpio de fondo. Los objetos de contorno recto y las manos se trazan con curvas ajustadas al borde real; el corte entra 1–2 px y el filo toma el color de la propia piel u objeto.
+3. Se revisan sobre marfil y sobre magenta **al aumento que permite el móvil** (tamaño real del archivo o mayor), no a tamaño reducido: sin ondas, motas, halos ni restos entre los dedos.
 
 **Luz y color** (`tools/tratamiento_recortes.py`)
 1. Blanco de referencia de cada foto llevado a un mismo neutro.
@@ -86,6 +87,8 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 
 Salida: WebP con transparencia, `width`, `height` y `--ar` (proporción) en cada `<img>` para que nada salte al cargar.
 `tools/tratamiento_fotos.py` queda para fotos rectangulares, como la imagen de compartir.
+
+**Imagen para compartir:** `compartir.jpg` (1200 × 630), en inglés, con la mano de la apertura.
 
 **Imágenes de la portada**
 | Sección | Archivo | Foto |
