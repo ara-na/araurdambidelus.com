@@ -1,0 +1,36 @@
+/* Páginas de caso · zona corporativa. Se carga después de corporativo.css */
+.caso section{border:0}
+.spine{position:absolute}
+.c-hero{padding:clamp(2.5rem,5vw,4rem) 0 0!important}
+.c-hero .wrap{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter);align-items:end;position:relative}
+.c-tit{grid-column:1/span 7;align-self:center;padding:2rem 0 4rem}
+.volver{font:300 .95rem var(--display);display:inline-block;margin-bottom:3rem}.volver::before{content:"← "}
+.c-tit h1{margin:1.6rem 0 0;font-size:clamp(2.6rem,1.6rem + 4.2vw,5rem)}
+.c-tit h1 small{display:block;font-size:1.45rem;font-weight:500;letter-spacing:0;margin-bottom:.7rem;line-height:1.2}
+.c-mano{grid-column:8/span 5}.c-mano img{width:min(100%,25rem);margin-left:auto}
+.c-hero::after{content:"";display:block;height:1px;background:var(--ink);max-width:calc(var(--max) - 2*var(--gutter));margin:0 auto;width:calc(100% - 2*var(--gutter))}
+.c-cuerpo{padding-top:clamp(3rem,6vw,5.5rem)!important}
+.c-cuerpo .wrap{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter);align-items:start}
+.caso aside{grid-column:1/span 4;position:sticky;top:2rem;font-family:var(--display);font-weight:300;font-size:.95rem;line-height:1.5}
+.caso aside h2{font-size:1.45rem;font-weight:500;line-height:1.2;margin-bottom:1.2rem}
+.caso dl{margin:0}.caso dl div{border-top:1px solid var(--ink);padding:.9rem 0 1.1rem}
+.caso dt{font-weight:500;font-size:.8rem;color:var(--grey);letter-spacing:.04em;margin-bottom:.25rem}.caso dd{margin:0}
+.c-txt{grid-column:6/span 7}
+.c-txt>p{max-width:34em}
+.c-txt .grande{font:300 clamp(1.75rem,1.2rem + 2vw,2.7rem)/1.22 var(--display);max-width:17em;margin:2.6rem 0 2.8rem}
+.c-caps{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2.6rem 0 3rem;align-items:start}
+.c-caps img{width:100%;border:1px solid var(--ink)}
+.c-dib{margin:2.6rem 0 3rem}.c-dib img{width:min(100%,24rem)}
+.c-txt .clave{border-left:1px solid var(--ink);padding-left:1.4rem;margin:1.8rem 0}
+.caso .c-ia{border-top:1px solid var(--ink);padding:2rem 0 1.2rem;margin-top:4rem}
+.c-ia h2{font-size:1.45rem;font-weight:500;line-height:1.25;margin-bottom:1.2rem}
+.c-ia p{max-width:34em}
+.c-act .btn{margin-top:0}
+.c-act{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem 2rem}
+.c-act .more{background-position:0 100%}
+@media (max-width:720px){
+ .c-hero .wrap,.c-cuerpo .wrap{display:block}
+ .volver{margin-bottom:1.8rem}.c-tit{padding:0 0 2.4rem}.c-mano img{width:78%;margin:0 auto}
+ .caso aside{position:static;margin-bottom:3rem}
+ .c-caps{grid-template-columns:1fr}
+}

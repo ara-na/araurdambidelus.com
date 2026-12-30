@@ -105,3 +105,9 @@ Salida: WebP con transparencia, `width`, `height` y `--ar` (proporción) en cada
 ## 8. Páginas previstas (pendientes de acordar con Ara)
 Perfil · Enfoque pedagógico · Proyectos (¡A jugar!, Creative Arts & Inquiry, Material Exploration, 100 días/100 collages) · Diseño de experiencias de aprendizaje · Recursos y publicaciones (no se publica mientras esté vacía) · Contacto.
 Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos sobre las rocas (inspiración cerámica), las memorias de la Escuela de Arte y el tatuaje de la amapola.
+
+## 9. Páginas de caso (`/proyectos/…`)
+- Primera página: `/proyectos/a-jugar/`, «Las ganas llegan después». Comparte cabecera, pie, idiomas y `corporativo.css` con la portada; lo propio está en `caso.css`.
+- Estructura: título y foto · ficha breve al lado · relato en primera persona con frases destacadas · capturas reales por idioma · cómo se hizo (con IA).
+- Los textos son de Ara. No añadir resultados que no se hayan medido: se dice «observado en el aula».
+- Excepción a «sin personajes»: el dibujo original de Elliot (`caso-dibujo.webp`), solo en línea antracita, porque es un documento de la historia. Autorizado por él y su familia. Lleva siempre su crédito.
