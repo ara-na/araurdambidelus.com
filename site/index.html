@@ -209,15 +209,18 @@ function setL(l){
   document.querySelectorAll("[data-t]").forEach(e=>{const v=T[l][e.dataset.t];if(v==null)return;e.hasAttribute("data-html")?e.innerHTML=v:e.textContent=v});
   document.querySelectorAll("[data-ta]").forEach(e=>{e.alt=ALT[l][e.dataset.ta.slice(1)-1]});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
-  try{localStorage.setItem("lang",l)}catch(e){}
+  try{localStorage.setItem("lang",l);localStorage.setItem("aJugar-lang",l)}catch(e){} /* misma elección en /ajugar/ */
 }
-document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setL(b.dataset.l));
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{setL(b.dataset.l);
+  const u=new URL(location.href);if(u.searchParams.has("lang")){u.searchParams.set("lang",b.dataset.l);history.replaceState(null,"",u)}});
 const mb=document.getElementById("menuBtn"),nv=document.getElementById("nav");
 mb.onclick=()=>{const o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
 nv.querySelectorAll("a").forEach(a=>a.onclick=()=>{nv.classList.remove("open");mb.setAttribute("aria-expanded",false)});
-let s=null;try{s=localStorage.getItem("lang")}catch(e){}
+const guardado=()=>{try{return localStorage.getItem("aJugar-lang")||localStorage.getItem("lang")}catch(e){return null}};
 const q=new URLSearchParams(location.search).get("lang");
-setL(q||s||(navigator.language||"es").slice(0,2));
+const atras=(performance.getEntriesByType("navigation")[0]||{}).type==="back_forward";
+setL((atras&&guardado())||q||guardado()||(navigator.language||"es").slice(0,2));
+addEventListener("pageshow",e=>{if(e.persisted&&guardado())setL(guardado())});
 </script>
 </body>
 </html>
