@@ -332,3 +332,17 @@ footer{border-top-color:var(--ink)}
 .p-ajugar .img img{width:82%!important}}
 .i-ceramica img{width:96%!important;height:auto!important;aspect-ratio:auto var(--ar)!important}
 .proj .meta .more{display:inline-block;margin-top:.7rem}
+
+/* Trayectoria (dentro de Perfil) */
+.tray{grid-column:1/-1;display:grid;grid-template-columns:subgrid;margin-top:clamp(2.5rem,6vw,5rem);align-items:start}
+.tray-h{grid-column:1/span 4}
+.tray h3{font:300 clamp(1.6rem,1.2rem + 1.4vw,2.3rem)/1.2 var(--display);margin:0 0 1rem}
+.tray-h p{max-width:22em}
+.tray ol{grid-column:6/-1;list-style:none;margin:0;padding:0;border-bottom:1px solid var(--ink)}
+.tray li{display:grid;grid-template-columns:7.5rem 1fr;gap:1.5rem;border-top:1px solid var(--ink);padding:1.1rem 0 1.3rem}
+.tray .y{font:300 .95rem/1.6 var(--display);color:var(--grey);white-space:nowrap}
+.tray h4{font:500 1.02rem/1.4 var(--display);margin:0 0 .25rem}
+.tray li p,.tray-f p{margin:0}
+.tray-f{grid-column:6/-1;display:grid;grid-template-columns:2fr 1fr;gap:1.5rem 2.5rem;margin-top:2rem}
+@media (max-width:900px){.tray{display:block;width:100%}.tray ol{margin-top:2rem}}
+@media (max-width:560px){.tray li{grid-template-columns:1fr;gap:.2rem}.tray-f{grid-template-columns:1fr}}

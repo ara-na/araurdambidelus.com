@@ -111,3 +111,7 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Estructura: título y foto · ficha breve al lado · relato en primera persona con frases destacadas · capturas reales por idioma · cómo se hizo (con IA).
 - Los textos son de Ara. No añadir resultados que no se hayan medido: se dice «observado en el aula».
 - Excepción a «sin personajes»: el dibujo original de Elliot (`caso-dibujo.webp`), solo en línea antracita, porque es un documento de la historia. Autorizado por él y su familia. Lleva siempre su crédito.
+
+## 10. Trayectoria (dentro de Perfil)
+- Etapas en lista con líneas finas, sin nombres de escuelas ni empresas. Los números 01–05 son solo de las secciones; las tarjetas de proyecto no llevan número.
+- No se cuelga el CV en PDF (caduca pronto): el detalle está en LinkedIn y el CV se envía con cada oferta.
