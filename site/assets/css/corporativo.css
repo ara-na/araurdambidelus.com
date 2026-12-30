@@ -119,10 +119,9 @@ figure{margin:0}
 .approach .intro h2{margin:1.6rem 0 2rem}
 .approach figure{margin-top:2.5rem}
 .approach figure img{aspect-ratio:4/5;object-fit:cover}
-.approach ol{grid-column:7/span 6;list-style:none;margin:0;padding:0;counter-reset:p;align-self:center}
-.approach li{counter-increment:p;padding:2rem 0;border-top:1px solid var(--ink);display:grid;grid-template-columns:3.5rem 1fr;gap:1rem}
-.approach li:last-child{border-bottom:1px solid var(--mist)}
-.approach li::before{content:"0" counter(p);font-family:var(--display);font-weight:500;font-size:.85rem;color:var(--grey);padding-top:.45rem}
+.approach ul{grid-column:7/span 6;list-style:none;margin:0;padding:0;align-self:center}
+.approach li{padding:2rem 0;border-top:1px solid var(--ink)}
+.approach li:last-child{border-bottom:1px solid var(--ink)}
 .approach li h3{margin-bottom:.6rem}
 .approach li p{margin:0}
 
@@ -153,7 +152,7 @@ footer a{background-size:100% 1px}
   .profile figure{grid-column:1/span 5}
 .profile .txt{grid-column:6/span 7}
   .approach .intro{grid-column:1/span 12}
-.approach ol{grid-column:1/span 12}
+.approach ul{grid-column:1/span 12}
   .approach figure{max-width:60%}
   .contact .txt,.contact .links{grid-column:1/span 12}
 }
@@ -182,7 +181,7 @@ footer a{background-size:100% 1px}
   .grid{display:flex;flex-direction:column}
   .proj:nth-child(n){margin-top:0}
   .approach figure{max-width:100%}
-  .approach li{grid-template-columns:2.5rem 1fr;padding:1.5rem 0}
+  .approach li{padding:1.5rem 0}
   .projects-head{flex-direction:column;align-items:start}
 }
 @media (prefers-reduced-motion:reduce){
@@ -259,8 +258,8 @@ section+section{border-top:0}
 .i-collages{height:clamp(30rem,52vw,44rem)!important;padding:0!important;justify-content:flex-end!important;margin-right:calc(-1*var(--edge))}
 .i-collages img{max-width:none!important;height:100%}
 .approach .wrap{align-items:start}
-.approach .intro,.approach ol{grid-column:1/span 6!important}
-.approach ol{grid-row:2;margin-top:3rem}
+.approach .intro,.approach ul{grid-column:1/span 6!important}
+.approach ul{grid-row:2;margin-top:3rem}
 .approach .letras{grid-column:7/span 6;grid-row:1/span 2;margin:0 calc(-1*var(--edge)) 0 1.5rem;align-self:center}
 .approach .letras img{width:100%;max-width:none;height:auto;display:block}
 @media (max-width:720px){
@@ -268,7 +267,7 @@ section+section{border-top:0}
   .p-ajugar .meta{margin-top:1.6rem}
   .i-collages{height:auto!important}
 .i-collages img{width:100%!important;height:auto}
-  .approach .intro,.approach ol,.approach .letras{grid-column:1/-1!important;grid-row:auto}
+  .approach .intro,.approach ul,.approach .letras{grid-column:1/-1!important;grid-row:auto}
   .approach .letras{margin:2.5rem calc(-1*var(--edge)) 0 0}
 }
 .p-ajugar>a{border-bottom:0;padding-bottom:0}
@@ -346,3 +345,4 @@ footer{border-top-color:var(--ink)}
 .tray-f{grid-column:6/-1;display:grid;grid-template-columns:2fr 1fr;gap:1.5rem 2.5rem;margin-top:2rem}
 @media (max-width:900px){.tray{display:block;width:100%}.tray ol{margin-top:2rem}}
 @media (max-width:560px){.tray li{grid-template-columns:1fr;gap:.2rem}.tray-f{grid-template-columns:1fr}}
+@media (max-width:720px){.approach ul{margin-top:.5rem}}

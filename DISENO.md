@@ -113,5 +113,5 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Excepción a «sin personajes»: el dibujo original de Elliot (`caso-dibujo.webp`), solo en línea antracita, porque es un documento de la historia. Autorizado por él y su familia. Lleva siempre su crédito.
 
 ## 10. Trayectoria (dentro de Perfil)
-- Etapas en lista con líneas finas, sin nombres de escuelas ni empresas. Los números 01–05 son solo de las secciones; las tarjetas de proyecto no llevan número.
+- Etapas en lista con líneas finas, sin nombres de escuelas ni empresas. Los números 01–05 son solo de las secciones; ni las tarjetas de proyecto ni los principios de Enfoque llevan número.
 - No se cuelga el CV en PDF (caduca pronto): el detalle está en LinkedIn y el CV se envía con cada oferta.
