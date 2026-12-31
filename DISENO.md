@@ -121,3 +121,6 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Créditos obligatorios: Atelier (taller) y Guridi («Pasen y vean»).
 - En la foto de las torres, el niño sale desenfocado por el movimiento y con permiso. Los nombres de niños escritos en las cajas se borran. No usar las fotos del archivo en las que se ven caras de otros niños.
 - Los recortes se revisan ampliados al 200–300 %, sobre el fondo marfil y sobre un color oscuro, antes de publicar.
+
+## 12. Imagen para compartir
+- `compartir-movil.jpg` (1200×630, en inglés): la mano con el móvil y ¡A jugar!. La usan todas las páginas. Si cambia, darle un nombre nuevo: WhatsApp y LinkedIn guardan la anterior.
