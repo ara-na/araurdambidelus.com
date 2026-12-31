@@ -44,3 +44,8 @@
 /* Foto vertical: alineada con el texto; en el móvil ocupa todo el ancho */
 .c-sale{max-width:34rem}
 @media (max-width:720px){.c-sale{max-width:none;margin-right:calc(-1*var(--gutter));margin-left:calc(-1*var(--gutter))}.c-sale figcaption{padding:0 var(--gutter)}}
+.c-medio{max-width:30rem}
+/* Los brazos entran desde los bordes de la página */
+.c-tazas{padding:clamp(1rem,3vw,2.5rem) 0 0!important;overflow:hidden}.c-tazas .c-rec{margin:0}.c-tazas figcaption{max-width:calc(var(--max) - 2*var(--gutter));width:calc(100% - 2*var(--gutter));margin:.8rem auto 0}
+@media (max-width:720px){.c-tazas img{width:130%;max-width:none;margin-left:-15%}}
+@media (max-width:720px){.c-ancha{margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter))}.c-ancha figcaption{padding:0 var(--gutter)}}

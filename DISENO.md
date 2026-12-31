@@ -124,3 +124,10 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 
 ## 12. Imagen para compartir
 - `compartir-movil.jpg` (1200×630, en inglés): la mano con el móvil y ¡A jugar!. La usan todas las páginas. Si cambia, darle un nombre nuevo: WhatsApp y LinkedIn guardan la anterior.
+
+## 13. Página «Pensar con las manos» (`/proyectos/manos/`)
+- Une arte y cerámica. Las tarjetas «Creative Arts & Inquiry» y «Material Exploration» de la portada llevan a ella.
+- Hilo: la taza. Empieza y acaba en el aula; la cerámica explica por qué se suelta el plan.
+- Ningún alumno se describe ni se identifica: se habla de cómo se entra en la clase, no de cómo es el niño.
+- `r-tazas.webp`: cuatro pares de manos a todo el ancho (`.c-tazas`); los brazos entran desde los bordes de la página. Se borró el texto de una pulsera por privacidad.
+- Cierre: «La taza se queda en el estante. Lo aprendido se queda en las manos.»
