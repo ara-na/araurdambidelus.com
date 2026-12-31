@@ -117,7 +117,7 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - No se cuelga el CV en PDF (caduca pronto): el detalle está en LinkedIn y el CV se envía con cada oferta.
 
 ## 11. Caso de lectura (`/proyectos/lectura/`)
-- «Un colegio que aprendió a contar historias». Tres imágenes, no más: `r-jacaranda-lila` (cuelga del borde superior derecho; color del original, sin subir la saturación), `r-libros` y `r-torres`. Las figuras cortadas por abajo se apoyan siempre en una línea fina.
+- «Un colegio que aprendió a contar historias». Tres imágenes, no más: `r-jacaranda-lila` (cuelga del borde superior derecho; color del original, sin subir la saturación), `r-libros` y `r-torres-entra` (niño en movimiento; encuadre de Ara: entra por la izquierda y corta bajo el pantalón). Las figuras cortadas por abajo se apoyan siempre en una línea fina.
 - Créditos obligatorios: Atelier (taller) y Guridi («Pasen y vean»).
-- En la foto de las torres, el niño sale de espaldas y con permiso. No usar las fotos del archivo en las que se ven caras de otros niños.
-- Los recortes se revisan al 200 % sobre el fondo marfil antes de publicar.
+- En la foto de las torres, el niño sale desenfocado por el movimiento y con permiso. Los nombres de niños escritos en las cajas se borran. No usar las fotos del archivo en las que se ven caras de otros niños.
+- Los recortes se revisan ampliados al 200–300 %, sobre el fondo marfil y sobre un color oscuro, antes de publicar.

@@ -41,3 +41,6 @@
 .c-flor{grid-column:8/span 5;align-self:start;margin-right:calc(-1*var(--edge));padding-bottom:2.5rem}.c-flor img{width:100%;height:auto;display:block}
 .c-hero:has(.c-flor) .c-tit{padding-top:clamp(2.5rem,5vw,4rem)}
 @media (max-width:720px){.c-hero:has(.c-flor) .wrap{display:flex;flex-direction:column}.c-flor{order:-1;width:68%;align-self:flex-end;padding-bottom:0}.c-hero:has(.c-flor) .c-tit{padding-top:1.6rem;align-self:flex-start}}
+/* Foto vertical: alineada con el texto; en el móvil ocupa todo el ancho */
+.c-sale{max-width:34rem}
+@media (max-width:720px){.c-sale{max-width:none;margin-right:calc(-1*var(--gutter));margin-left:calc(-1*var(--gutter))}.c-sale figcaption{padding:0 var(--gutter)}}
