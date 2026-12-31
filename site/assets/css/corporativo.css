@@ -313,9 +313,9 @@ footer{border-top-color:var(--ink)}
 .p-pyp .meta{margin-top:1.4rem;max-width:34rem}
 .contact .planta img{margin-left:auto;margin-right:0}
 @media (min-width:721px){
- .proj:nth-child(3),.proj:nth-child(4){display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;align-self:stretch}
- .proj:nth-child(3) .proj-in,.proj:nth-child(4) .proj-in{display:contents}
- .proj:nth-child(3) .img,.proj:nth-child(4) .img{align-self:end}
+ .p-par{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;align-self:stretch}
+ .p-par .proj-in{display:contents}
+ .p-par .img{align-self:end}
 }
 
 /* ¡A jugar!: la mano con el móvil sube desde la línea */
@@ -346,3 +346,11 @@ footer{border-top-color:var(--ink)}
 @media (max-width:900px){.tray{display:block;width:100%}.tray ol{margin-top:2rem}}
 @media (max-width:560px){.tray li{grid-template-columns:1fr;gap:.2rem}.tray-f{grid-template-columns:1fr}}
 @media (max-width:720px){.approach ul{margin-top:.5rem}}
+
+/* Tarjeta de lectura: imagen ancha a la derecha */
+.p-lectura{grid-column:1/-1!important;margin-top:clamp(3rem,6vw,5.5rem)!important}
+.p-lectura>a{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;align-items:end}
+.p-lectura .img{grid-column:6/span 7;grid-row:1;height:auto}
+.p-lectura .img img{width:100%;height:auto;max-height:none}
+.p-lectura .meta{grid-column:1/span 4;grid-row:1;margin:0}
+@media (max-width:720px){.p-lectura>a{display:block}.p-lectura .meta{margin-top:1.6rem}}

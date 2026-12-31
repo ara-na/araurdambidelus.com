@@ -34,3 +34,10 @@
  .caso aside{position:static;margin-bottom:3rem}
  .c-caps{grid-template-columns:1fr}
 }
+.c-ph{border:1px dashed var(--grey);height:clamp(14rem,24vw,20rem);display:grid;place-items:center;margin:2.4rem 0 2.8rem;font:300 .95rem var(--display);color:var(--grey);text-align:center;padding:1rem}
+.c-ph.alto{height:auto;aspect-ratio:4/5;margin:0 0 2.5rem}
+.c-rec{margin:2.8rem 0 3rem}.c-rec img{width:100%;height:auto;display:block;border-bottom:1px solid var(--ink)}.c-rec figcaption{margin-top:.8rem}
+.c-hero:has(.c-flor){padding-top:0!important;overflow:hidden}
+.c-flor{grid-column:8/span 5;align-self:start;margin-right:calc(-1*var(--edge));padding-bottom:2.5rem}.c-flor img{width:100%;height:auto;display:block}
+.c-hero:has(.c-flor) .c-tit{padding-top:clamp(2.5rem,5vw,4rem)}
+@media (max-width:720px){.c-hero:has(.c-flor) .wrap{display:flex;flex-direction:column}.c-flor{order:-1;width:68%;align-self:flex-end;padding-bottom:0}.c-hero:has(.c-flor) .c-tit{padding-top:1.6rem;align-self:flex-start}}

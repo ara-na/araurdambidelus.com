@@ -115,3 +115,9 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 ## 10. Trayectoria (dentro de Perfil)
 - Etapas en lista con líneas finas, sin nombres de escuelas ni empresas. Los números 01–05 son solo de las secciones; ni las tarjetas de proyecto ni los principios de Enfoque llevan número.
 - No se cuelga el CV en PDF (caduca pronto): el detalle está en LinkedIn y el CV se envía con cada oferta.
+
+## 11. Caso de lectura (`/proyectos/lectura/`)
+- «Un colegio que aprendió a contar historias». Tres imágenes, no más: `r-jacaranda` (cuelga del borde superior derecho), `r-libros` y `r-torres`. Las figuras cortadas por abajo se apoyan siempre en una línea fina.
+- Créditos obligatorios: Atelier (taller) y Guridi («Pasen y vean»).
+- En la foto de las torres, el niño sale de espaldas y con permiso. No usar las fotos del archivo en las que se ven caras de otros niños.
+- Los recortes se revisan al 200 % sobre el fondo marfil antes de publicar.
