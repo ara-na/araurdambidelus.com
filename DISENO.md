@@ -88,7 +88,7 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 Salida: WebP con transparencia, `width`, `height` y `--ar` (proporción) en cada `<img>` para que nada salte al cargar.
 `tools/tratamiento_fotos.py` queda para fotos rectangulares, como la imagen de compartir.
 
-**Imagen para compartir:** `compartir.jpg` (1200 × 630), en inglés, con la mano de la apertura.
+**Imagen para compartir:** ver el apartado 12.
 
 **Imágenes de la portada**
 | Sección | Archivo | Foto |
