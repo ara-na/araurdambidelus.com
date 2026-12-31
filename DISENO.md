@@ -57,7 +57,7 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 | Foto a sangre | `.pintando` | Alumnos coloreando: a todo el ancho entre dos líneas de 1 px, con el papel fundido con el marfil |
 | Lista de principios | `.approach ol` | Numeración automática y líneas de 1 px |
 | Enlace de texto | `a` | Subrayado de 1 px en tinta → 2 px fucsia al pasar el ratón |
-| Enlace «ver más» | `.more` | Museo 500 + flecha → |
+| Enlace «ver más» | `.more` | Museo 500 + flecha →. Toda tarjeta que lleva a una historia acaba en «Leer la historia →» |
 | Botón | `.btn` | Borde de 1 px, se invierte al pasar el ratón. Sin sombras. |
 | Bloque de contacto | `.contact .links` | Lista con líneas y rótulos en versales |
 | Icono de la pestaña | `favicon.ico`, `assets/img/icono-*.png` | «A» en Museo 500, tinta sobre marfil |
@@ -67,6 +67,8 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 - `:focus-visible` con contorno de 2 px en tinta · enlace «Saltar al contenido» · `prefers-reduced-motion` desactiva las transiciones.
 - Imágenes decorativas con `alt=""`. Las que aportan información llevan descripción en los tres idiomas.
 - Idioma del documento (`lang`) actualizado al cambiar de idioma.
+- Idioma al entrar: el elegido antes; si no, el primero del navegador que tengamos (catalán, euskera y gallego → español); si no hay ninguno, inglés.
+- Botones de idioma y menú: 44 px de alto de pulsación.
 
 ## 7. Fotografía: recorte y tratamiento común
 **Composición: «La mano entra en la página»**
@@ -109,6 +111,7 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 ## 9. Páginas de caso (`/proyectos/…`)
 - Primera página: `/proyectos/a-jugar/`, «Las ganas llegan después». Comparte cabecera, pie, idiomas y `corporativo.css` con la portada; lo propio está en `caso.css`.
 - Estructura: título y foto · ficha breve al lado · relato en primera persona con frases destacadas · capturas reales por idioma · cómo se hizo (con IA).
+- Las historias se enlazan en círculo: ¡A jugar! → manos → lectura → ¡A jugar!. En los textos, sin fechas relativas («este otoño», «este curso»), que envejecen.
 - Los textos son de Ara. No añadir resultados que no se hayan medido: se dice «observado en el aula».
 - Excepción a «sin personajes»: el dibujo original de Elliot (`caso-dibujo.webp`), solo en línea antracita, porque es un documento de la historia. Autorizado por él y su familia. Lleva siempre su crédito.
 

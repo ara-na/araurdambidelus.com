@@ -354,3 +354,9 @@ footer{border-top-color:var(--ink)}
 .p-lectura .img img{width:100%;height:auto;max-height:none}
 .p-lectura .meta{grid-column:1/span 4;grid-row:1;margin:0}
 @media (max-width:720px){.p-lectura>a{display:block}.p-lectura .meta{margin-top:1.6rem}}
+
+/* Botones de idioma y menú: mismo aspecto, zona de pulsación de 44 px de alto */
+.lang button,.menu-btn{position:relative}
+.lang button::after,.menu-btn::after{content:"";position:absolute;inset:-9px 0}
+.menu-btn::after{inset:-8px -6px}
+@media (min-width:380px) and (max-width:720px){.lang button{padding-left:.65rem;padding-right:.65rem}}
