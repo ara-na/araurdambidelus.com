@@ -47,8 +47,8 @@ nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:2rem;font-family
 nav.main a{background-size:0 1px}
 nav.main a:hover{background-size:100% 2px}
 .lang{display:flex;gap:.25rem}
-.lang button{font:500 .72rem var(--display);letter-spacing:.14em;border:0;background:none;color:var(--grey);padding:.4rem .45rem;cursor:pointer;border-bottom:1px solid transparent}
-.lang button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.lang :is(button,a){font:500 .72rem var(--display);letter-spacing:.14em;border:0;background:none;color:var(--grey);padding:.4rem .45rem;cursor:pointer;border-bottom:1px solid transparent}
+.lang :is([aria-pressed=true],[aria-current]){color:var(--ink);border-bottom-color:var(--ink)}
 .right{display:flex;align-items:center;gap:2rem}
 .menu-btn{display:none;font:300 .95rem var(--display);background:none;border:0;color:var(--ink);cursor:pointer;padding:.4rem 0}
 
@@ -170,7 +170,7 @@ footer a{background-size:100% 1px}
 }
 @media (max-width:359px){
   .brand{letter-spacing:.08em;font-size:.7rem}
-  .lang button{letter-spacing:.06em;padding:.4rem .3rem}
+  .lang :is(button,a){letter-spacing:.06em;padding:.4rem .3rem}
 }
 @media (max-width:720px){
   .hero .wrap{display:flex;flex-direction:column-reverse;gap:2rem}
@@ -342,11 +342,12 @@ footer{border-top-color:var(--ink)}
 .p-lectura .meta{grid-column:1/span 4;grid-row:1;margin:0}
 @media (max-width:720px){.p-lectura>a{display:block}.p-lectura .meta{margin-top:1.6rem}}
 
+.lang a,.lang a:hover{background-image:none;line-height:normal}
 /* Botones de idioma y menú: mismo aspecto, zona de pulsación de 44 px de alto */
-.lang button,.menu-btn{position:relative}
-.lang button::after,.menu-btn::after{content:"";position:absolute;inset:-9px 0}
+.lang :is(button,a),.menu-btn{position:relative}
+.lang :is(button,a)::after,.menu-btn::after{content:"";position:absolute;inset:-9px 0}
 .menu-btn::after{inset:-8px -6px}
-@media (min-width:380px) and (max-width:720px){.lang button{padding-left:.65rem;padding-right:.65rem}}
+@media (min-width:380px) and (max-width:720px){.lang :is(button,a){padding-left:.65rem;padding-right:.65rem}}
 
 /* Trayectoria: sección propia, después de Enfoque */
 .career .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter)}

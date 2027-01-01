@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · Ara Urdambidelus</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icono-192.png">
+<link rel="apple-touch-icon" href="/assets/img/icono-180.png">
+<link rel="preload" href="/assets/fonts/museo-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/andada-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/corporativo.css?v=20270101b">
+<link rel="stylesheet" href="/assets/css/caso.css?v=5">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/#top" data-h="/#top">ARA URDAMBIDELUS</a>
+    <div class="right">
+      <nav class="main" id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="/#perfil" data-h="/#perfil" data-t="nav1">Perfil</a></li>
+          <li><a href="/#proyectos" data-h="/#proyectos" data-t="nav3">Proyectos</a></li>
+          <li><a href="/#enfoque" data-h="/#enfoque" data-t="nav2">Enfoque</a></li>
+          <li><a href="/#contacto" data-h="/#contacto" data-t="nav4">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="Idioma · Språk · Language">
+        <button data-l="es" aria-pressed="true">ES</button><button data-l="sv" aria-pressed="false">SV</button><button data-l="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" data-t="menu">Menú</button>
+    </div>
+  </div>
+</header>
+
+<div class="spine" aria-hidden="true"><span>ARA URDAMBIDELUS</span><small>portfolio</small></div>
+
+<main id="main" class="caso">
+  <section class="c-hero c-404"><div class="wrap">
+    <div class="c-tit"><p class="label"><span data-t="k">404 · Página no encontrada</span></p>
+      <h1 data-t="h">Esta página se rompió por el camino.</h1>
+      <p class="lead" data-t="p">O quizá cambió de sitio. Equivocarse es parte del proceso: podemos volver a empezar.</p>
+      <p class="c-act"><a class="btn" href="/" data-h="/" data-t="b">Volver al inicio</a><a class="more" href="/#proyectos" data-h="/#proyectos" data-t="pr">Ver los proyectos</a><a class="more" href="/ajugar/" data-t="aj">Ir a ¡A jugar!</a></p></div>
+    <div class="c-mano"><img src="/assets/img/r-ceramica.webp?v=2" data-ta="alt" alt="Dos manos levantan las mitades de un plato blanco partido, cruzado por cinco líneas negras." width="1400" height="1290"></div>
+  </div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© <span id="anio">2026</span> Ara Urdambidelus</span>
+    <span data-t="f1" data-html>Tipografía: Museo, de <a href="https://www.exljbris.com" rel="noopener">exljbris</a> · Andada Pro, de Huerta Tipográfica</span>
+  </div>
+</footer>
+<script>
+const T={"es": {"title": "Página no encontrada · Ara Urdambidelus", "k": "404 · Página no encontrada", "h": "Esta página se rompió por el camino.", "p": "O quizá cambió de sitio. Equivocarse es parte del proceso: podemos volver a empezar.", "b": "Volver al inicio", "pr": "Ver los proyectos", "aj": "Ir a ¡A jugar!", "alt": "Dos manos levantan las mitades de un plato blanco partido, cruzado por cinco líneas negras."}, "sv": {"title": "Sidan finns inte · Ara Urdambidelus", "k": "404 · Sidan finns inte", "h": "Den här sidan gick sönder på vägen.", "p": "Eller så har den flyttat. Att göra fel hör till processen: vi kan börja om.", "b": "Till startsidan", "pr": "Se projekten", "aj": "Till ¡A jugar!", "alt": "Två händer lyfter halvorna av en trasig vit tallrik som korsas av fem svarta linjer.", "skip": "Hoppa till innehållet", "nav1": "Profil", "nav2": "Förhållningssätt", "nav3": "Projekt", "nav4": "Kontakt", "menu": "Meny", "f1": "Typsnitt: Museo, av <a href=\"https://www.exljbris.com\" rel=\"noopener\">exljbris</a> · Andada Pro, av Huerta Tipográfica"}, "en": {"title": "Page not found · Ara Urdambidelus", "k": "404 · Page not found", "h": "This page broke along the way.", "p": "Or perhaps it has moved. Getting things wrong is part of the process: we can begin again.", "b": "Back to the home page", "pr": "See the projects", "aj": "Go to ¡A jugar!", "alt": "Two hands raise the halves of a broken white plate crossed by five black lines.", "skip": "Skip to content", "nav1": "Profile", "nav2": "Approach", "nav3": "Projects", "nav4": "Contact", "menu": "Menu", "f1": "Typefaces: Museo, by <a href=\"https://www.exljbris.com\" rel=\"noopener\">exljbris</a> · Andada Pro, by Huerta Tipográfica"}};
+document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;if(!(k in T.es))T.es[k]=e.innerHTML});
+function setL(l){
+  document.documentElement.lang=l;document.title=T[l].title;
+  document.querySelectorAll("[data-t]").forEach(e=>{const v=T[l][e.dataset.t];if(v!=null)e.innerHTML=v});
+  document.querySelectorAll("[data-ta]").forEach(e=>{e.alt=T[l][e.dataset.ta]});
+  document.querySelectorAll("[data-h]").forEach(e=>{e.href="/"+l+e.dataset.h});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{setL(b.dataset.l);
+  try{localStorage.setItem("lang",b.dataset.l);localStorage.setItem("aJugar-lang",b.dataset.l)}catch(e){}});
+const mb=document.getElementById("menuBtn"),nv=document.getElementById("nav");
+mb.onclick=()=>{const o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
+const guardado=()=>{try{return localStorage.getItem("aJugar-lang")||localStorage.getItem("lang")}catch(e){return null}};
+/* Idioma: el de la dirección (/sv/…), el elegido antes, el del navegador o inglés */
+const delNavegador=()=>(navigator.languages||[navigator.language||"en"]).map(x=>x.slice(0,2).toLowerCase()).map(x=>({ca:"es",eu:"es",gl:"es"})[x]||x).find(x=>T[x]);
+setL([location.pathname.split("/")[1],guardado(),delNavegador(),"en"].find(x=>x&&Object.hasOwn(T,x)));
+document.getElementById("anio").textContent=Math.max(2026,new Date().getFullYear());
+</script>
+</body>
+</html>

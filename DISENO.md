@@ -134,3 +134,13 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Ningún alumno se describe ni se identifica: se habla de cómo se entra en la clase, no de cómo es el niño.
 - `r-tazas-2.webp`: cuatro pares de manos a todo el ancho (`.c-tazas`); los brazos entran desde los bordes de la página. Se borró el texto de una pulsera por privacidad.
 - Cierre: «La taza se queda en el estante. Lo aprendido se queda en las manos.»
+
+## 14. Una dirección por idioma
+- Se edita solo `site/` (fuente única, con los tres idiomas en los diccionarios `T` y `ALT`). Al publicar, `tools/idiomas.mjs` genera `/es/…`, `/sv/…` y `/en/…` con el texto ya fijo, y `sitemap.xml`. No se guardan en el repositorio ni se editan a mano.
+- La dirección sin idioma (`/`, `/proyectos/…`) lleva a cada visitante al suyo: `?lang=`, el elegido antes, el del navegador o inglés. Los enlaces antiguos siguen valiendo.
+- Los títulos salen de cada página. Las descripciones para Google y para compartir están en `PAGINAS`, dentro de `tools/idiomas.mjs`. La imagen para compartir es la misma en los tres.
+- Si falta una traducción, la publicación se detiene y queda en línea la versión anterior.
+- Página nueva: añadirla a `PAGINAS` con sus tres descripciones.
+
+## 15. Página de error (`404.html`)
+- El plato partido y una frase con la idea de la web: equivocarse y volver a empezar. Lleva al inicio, a los proyectos y a ¡A jugar!. No aparece en Google.

@@ -49,3 +49,10 @@
 .c-tazas{padding:clamp(1rem,3vw,2.5rem) 0 0!important;overflow:hidden}.c-tazas .c-rec{margin:0}.c-tazas figcaption{max-width:calc(var(--max) - 2*var(--gutter));width:calc(100% - 2*var(--gutter));margin:.8rem auto 0}
 @media (max-width:720px){.c-tazas img{width:130%;max-width:none;margin-left:-15%}}
 @media (max-width:720px){.c-ancha{margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter))}.c-ancha figcaption{padding:0 var(--gutter)}}
+
+/* Página no encontrada (404.html) */
+.c-hero.c-404::after{content:none}
+.c-404 h1{margin-bottom:1.6rem}
+.c-404 .lead{max-width:26em;margin-bottom:2.4rem}
+.c-404 .c-mano img{width:min(100%,27rem)}
+@media (max-width:720px){.c-404 .c-mano img{width:82%}}
