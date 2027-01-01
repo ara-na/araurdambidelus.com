@@ -43,7 +43,7 @@ Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo 
 ## 4. Retícula y espacio
 - 12 columnas, ancho máximo de 1240 px y medianil `--gutter` = clamp(1.25rem → 3.5rem).
 - Secciones con aire: padding vertical clamp(4rem → 8.5rem), separadas por espacio. Las líneas de 1 px en tinta se reservan para apoyar las fotos.
-- Composición asimétrica: texto en 7 columnas e imagen en 5, o al revés. En proyectos, ¡A jugar! y Creative Arts ocupan todo el ancho; cerámica y collages comparten fila y línea de apoyo (`subgrid`).
+- Composición asimétrica: texto en 7 columnas e imagen en 5, o al revés. Orden de la portada: 01 apertura, 02 Perfil, 03 Proyectos, 04 Enfoque, 05 Trayectoria, 06 Contacto. En proyectos, cada uno ocupa su propia fila.
 - **Móvil (≤720 px):** se reorganiza, no se encoge. La imagen va primero en la apertura, el menú es plegable, todo en una columna y la firma vertical se oculta.
 
 ## 5. Componentes
@@ -98,8 +98,8 @@ Salida: WebP con transparencia, `width`, `height` y `--ar` (proporción) en cada
 | Apertura | `r-apertura` | Mano con la pieza de gres y el helecho |
 | Perfil | `r-origen` | Mano con el dibujo de 1981 |
 | ¡A jugar! | `r-movil` | Mano jugando en el móvil |
-| Creative Arts & Inquiry | `r-pintando` | Alumnos coloreando la mesa dibujada |
-| Material Exploration | `r-ceramica` | Plato partido |
+| Pensar con las manos (banquete) | `r-pintando` | Alumnos coloreando la mesa dibujada |
+| Pensar con las manos (plato) | `r-ceramica` | Plato partido |
 | 100 días, 100 collages | `r-cuaderno` | «Squeeze the day» |
 | Enfoque | `r-letras` | Manos con fichas de letras |
 | Contacto | `r-planta` | Mano con la suculenta (reflejada) |
@@ -115,8 +115,8 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Los textos son de Ara. No añadir resultados que no se hayan medido: se dice «observado en el aula».
 - Excepción a «sin personajes»: el dibujo original de Elliot (`caso-dibujo.webp`), solo en línea antracita, porque es un documento de la historia. Autorizado por él y su familia. Lleva siempre su crédito.
 
-## 10. Trayectoria (dentro de Perfil)
-- Etapas en lista con líneas finas, sin nombres de escuelas ni empresas. Los números 01–05 son solo de las secciones; ni las tarjetas de proyecto ni los principios de Enfoque llevan número.
+## 10. Trayectoria (sección 05, después de Enfoque)
+- Etapas en lista con líneas finas, sin nombres de escuelas ni empresas. Los números 01–06 son solo de las secciones; ni las tarjetas de proyecto ni los principios de Enfoque llevan número.
 - No se cuelga el CV en PDF (caduca pronto): el detalle está en LinkedIn y el CV se envía con cada oferta.
 
 ## 11. Caso de lectura (`/proyectos/lectura/`)
@@ -129,7 +129,7 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - `compartir-movil.jpg` (1200×630, en inglés): la mano con el móvil y ¡A jugar!. La usan todas las páginas. Si cambia, darle un nombre nuevo: WhatsApp y LinkedIn guardan la anterior.
 
 ## 13. Página «Pensar con las manos» (`/proyectos/manos/`)
-- Une arte y cerámica. Las tarjetas «Creative Arts & Inquiry» y «Material Exploration» de la portada llevan a ella.
+- Une arte y cerámica. En la portada tiene una sola tarjeta (`.p-manos`) con el mismo título: banquete a sangre, plato partido y texto.
 - Hilo: la taza. Empieza y acaba en el aula; la cerámica explica por qué se suelta el plan.
 - Ningún alumno se describe ni se identifica: se habla de cómo se entra en la clase, no de cómo es el niño.
 - `r-tazas-2.webp`: cuatro pares de manos a todo el ancho (`.c-tazas`); los brazos entran desde los bordes de la página. Se borró el texto de una pulsera por privacidad.

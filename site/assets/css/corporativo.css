@@ -250,11 +250,10 @@ section+section{border-top:0}
 
 /* ===== Selección de fotos (29 dic 2026) ===== */
 
-.p-ajugar,.p-pyp{grid-column:1/-1!important}
+.p-ajugar{grid-column:1/-1!important}
 .p-ajugar>a{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;align-items:end;border-bottom:1px solid var(--ink);padding-bottom:2.4rem}
 .p-ajugar .img{grid-column:1/span 7;border:0;height:auto;padding:0;justify-content:flex-start}
 .p-ajugar .meta{grid-column:8/span 5;margin:0}
-.p-pyp .meta{margin-top:2rem;max-width:34rem}
 .i-collages{height:clamp(30rem,52vw,44rem)!important;padding:0!important;justify-content:flex-end!important;margin-right:calc(-1*var(--edge))}
 .i-collages img{max-width:none!important;height:100%}
 .approach .wrap{align-items:start}
@@ -275,9 +274,6 @@ section+section{border-top:0}
 @media (max-width:720px){
 .approach .letras{width:calc(100% + var(--gutter))!important;margin-right:0;justify-self:start}}
 
-/* la mesa: vacía / coloreada, mismo encuadre a todo el ancho */
-
-.p-pyp .meta{margin-top:.5rem}
 /* cierre: la planta */
 
 .contact .wrap{align-items:end;row-gap:0}
@@ -288,7 +284,6 @@ section+section{border-top:0}
 .contact .planta img{display:block;width:min(88%,23rem);height:auto;aspect-ratio:auto var(--ar);margin-left:auto}
 footer{border-top-color:var(--ink)}
 @media (max-width:720px){
-  .p-pyp .meta{margin-top:1.4rem}
   .contact .txt,.contact .links{grid-column:1/-1;grid-row:auto}
   .contact .links ul{display:block}
   .contact .links{margin:2.4rem 0 1rem}
@@ -305,18 +300,10 @@ footer{border-top-color:var(--ink)}
 @media (max-width:720px){
  .pintando img{width:135%}
 }
-@media (min-width:721px){
-.p-pyp{margin-top:clamp(2.5rem,5vw,4.5rem)!important}}
 @media (max-width:720px){
 .pintando img{width:118%}}
 
-.p-pyp .meta{margin-top:1.4rem;max-width:34rem}
 .contact .planta img{margin-left:auto;margin-right:0}
-@media (min-width:721px){
- .p-par{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;align-self:stretch}
- .p-par .proj-in{display:contents}
- .p-par .img{align-self:end}
-}
 
 /* ¡A jugar!: la mano con el móvil sube desde la línea */
 
@@ -332,7 +319,7 @@ footer{border-top-color:var(--ink)}
 .i-ceramica img{width:96%!important;height:auto!important;aspect-ratio:auto var(--ar)!important}
 .proj .meta .more{display:inline-block;margin-top:.7rem}
 
-/* Trayectoria (dentro de Perfil) */
+/* Trayectoria */
 .tray{grid-column:1/-1;display:grid;grid-template-columns:subgrid;margin-top:clamp(2.5rem,6vw,5rem);align-items:start}
 .tray-h{grid-column:1/span 4}
 .tray h3{font:300 clamp(1.6rem,1.2rem + 1.4vw,2.3rem)/1.2 var(--display);margin:0 0 1rem}
@@ -360,3 +347,24 @@ footer{border-top-color:var(--ink)}
 .lang button::after,.menu-btn::after{content:"";position:absolute;inset:-9px 0}
 .menu-btn::after{inset:-8px -6px}
 @media (min-width:380px) and (max-width:720px){.lang button{padding-left:.65rem;padding-right:.65rem}}
+
+/* Trayectoria: sección propia, después de Enfoque */
+.career .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gutter)}
+.career{padding-top:0}
+.career .tray{margin-top:0}
+.career .tray-h h2{margin:1.6rem 0 1.4rem;font-size:clamp(1.8rem,1.2rem + 1.9vw,2.7rem);line-height:1.15}
+.career .tray-h .more{display:inline-block;margin-top:.4rem}
+@media (max-width:900px){.career .wrap{display:block}}
+/* «Pensar con las manos»: banquete a sangre + plato, una sola tarjeta. Collages, en fila propia */
+.p-manos,.p-collage{grid-column:1/-1!important}
+.p-manos{margin-top:clamp(2.5rem,5vw,4.5rem)!important}
+.p-manos .fila{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;align-items:end;margin-top:clamp(3rem,6vw,5.5rem)}
+.p-manos .img{grid-column:1/span 6;height:auto}
+.p-manos .meta{grid-column:8/span 5;margin:0}
+.p-collage .proj-in{display:grid;grid-template-columns:repeat(12,1fr);column-gap:1.5rem;align-items:end}
+.p-collage .img{grid-column:6/span 7;grid-row:1;height:clamp(28rem,46vw,40rem)!important}
+.p-collage .meta{grid-column:1/span 4;grid-row:1;margin:0}
+@media (max-width:720px){
+.p-manos .fila,.p-collage .proj-in{display:block}
+.p-manos .meta,.p-collage .meta{margin-top:1.6rem}
+.p-collage .img{height:auto!important}}
