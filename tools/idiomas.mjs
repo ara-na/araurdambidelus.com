@@ -39,6 +39,11 @@ const PAGINAS = {
     sv: { desc: "Bild och keramik i klassrummet: vad leran och ugnen lär oss om att lära." },
     en: { desc: "Art and ceramics in the classroom: what clay and the kiln teach about learning." },
   },
+  "/proyectos/collages/": {
+    es: { desc: "Un verano, un cuaderno y un collage al día: cien días practicando la atención." },
+    sv: { desc: "En sommar, en skissbok och ett collage om dagen: hundra dagar av att öva uppmärksamhet." },
+    en: { desc: "One summer, one sketchbook and one collage a day: a hundred days of practising attention." },
+  },
 };
 
 // Otras páginas que van en el mapa del sitio (cambian de idioma con su propio selector)

@@ -149,3 +149,10 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - «Así ha ido creciendo»: una idea por fecha, centrada en el español; el inglés aparece solo como origen, porque la web de hoy es sobre todo de español. Va después del cierre de la historia y antes del apartado de la IA (`.c-linea`).
 - Pareja antes / ahora (`.c-antes`), también en dos columnas en el móvil. La portada antigua sale del historial de `ara-na/juegos` (versión d7de079) y no se retoca.
 - Nada de resultados medidos ni de qué aula eran los primeros alumnos.
+
+## 17. Página «100 días, 100 collages» (`/proyectos/collages/`) · aprobada por Ara el 1 ene 2027
+- Selección de Ara: «Hold fast», «Xixón», «Outsider», «Sierra Alta», «Coffee roasters» y los mejillones. Seis cuadernos recortados con las reglas del apartado 7 (`r-collage-*.webp`). Uno abre la página, dos parejas en el centro (`.pareja`: dos cuadernos sueltos, sin línea) y otro acompaña al cierre.
+- Cada brazo entra desde el borde de la página (`.izq`, `.der`) o cuelga de la línea (`.cuelga`). En el móvil, el cuaderno suelto va primero y la mano queda siempre apoyada en su línea.
+- Animación (`assets/video/collage.mp4` y `.webm`): vídeo de Ara, foto a foto. Cuaderno y piezas recortados sobre marfil, sin mesa; se ha quitado un fotograma deformado. Se mueve solo cuando está a la vista, con botón para pausar, y no arranca si la persona ha pedido menos movimiento.
+- Las descripciones cuentan solo lo que se ve en cada collage.
+- Es un cuaderno personal, no un caso de aula: la etiqueta dice «Práctica diaria · Cuaderno personal», no lleva «Reto» y va la última entre los proyectos.

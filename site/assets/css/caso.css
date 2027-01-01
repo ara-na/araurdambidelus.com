@@ -66,3 +66,36 @@
 .c-linea li p{margin:0;max-width:30em}
 .c-antes{margin:2.6rem 0 0}
 @media (max-width:720px){.c-linea li{grid-template-columns:1fr}.c-antes{grid-template-columns:1fr 1fr;gap:.9rem}}
+
+/* 100 días, 100 collages: cada brazo entra desde el borde de la página o desde una línea */
+.c-h-col{padding-top:clamp(1rem,2.5vw,2rem)!important;overflow:hidden}
+.c-h-col::after{max-width:none;width:100%}
+.c-h-col .c-tit{grid-column:1/span 5;padding-bottom:3rem}
+.c-entra{grid-column:6/span 7;margin-right:calc(-1*var(--edge))}.c-entra img{display:block;width:100%;height:auto}
+.c-pieza{margin:0;max-width:36rem}.c-pieza figcaption{display:block}.c-pieza figcaption span{color:inherit}
+.c-pieza video{display:block;width:100%;height:auto;aspect-ratio:876/1040;mix-blend-mode:darken;--b:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 3%,#000 99%,transparent);-webkit-mask-image:var(--b);-webkit-mask-composite:source-in;mask-image:var(--b);mask-composite:intersect}
+.c-play{font:500 .9rem var(--display);letter-spacing:.04em;color:inherit;background:none;border:0;border-bottom:1px solid var(--ink);border-radius:0;display:block;padding:.7rem 0 .1rem;margin:0;min-height:44px;cursor:pointer}
+.c-play .para,.c-play.va .anda{display:none}.c-play.va .para{display:inline}
+.caso .c-muestra{padding:0;overflow:hidden}
+.c-fila{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter);align-items:center;position:relative;padding-top:clamp(3.5rem,7vw,6.5rem)}
+.c-fila::after{content:"";position:absolute;bottom:0;left:calc(-1*var(--edge));right:calc(-1*var(--edge));height:1px;background:var(--ink)}
+.c-fila img{display:block;width:100%;height:auto}
+.c-uno{grid-column:1/span 5;grid-row:1;align-self:end}.c-dos{grid-column:7/span 6;grid-row:1;padding-bottom:clamp(3.5rem,7vw,6.5rem)}
+.izq .c-uno{margin-left:calc(-1*var(--edge))}
+.der .c-uno{grid-column:8/span 5;margin-right:calc(-1*var(--edge))}.der .c-dos{grid-column:1/span 6}
+.cuelga{padding-top:0}.cuelga::after{bottom:auto;top:0}
+.cuelga .c-uno{align-self:start}.cuelga .c-dos{align-self:end;padding-bottom:0}
+.ultima .c-dos{padding-bottom:4rem}
+/* dos cuadernos sueltos, sin manos: no llevan línea */
+.pareja::after{content:none}.pareja .c-uno{grid-column:1/span 6;align-self:center}.pareja .c-dos{grid-column:7/span 6;padding-bottom:0}
+@media (max-width:720px){
+ .c-entra{width:100%;margin:0 calc(-1*var(--gutter)) 0 auto;width:calc(100% + var(--gutter))}
+ .c-h-col .c-tit{padding-bottom:1.6rem}
+ /* primero el cuaderno suelto y debajo la mano, apoyada en su línea */
+ .c-fila{display:flex;flex-direction:column-reverse;align-items:flex-start;padding-top:3.5rem}
+ .c-uno{width:calc(84% + var(--gutter))}.der .c-uno{align-self:flex-end;margin-right:calc(-1*var(--gutter))}.izq .c-uno{align-self:flex-start;margin-left:calc(-1*var(--gutter))}
+ .c-dos{width:88%;align-self:flex-end;padding-bottom:3rem}.der .c-dos{align-self:flex-start}
+ .cuelga{flex-direction:column;padding-top:0}.cuelga .c-dos{padding:3rem 0 0}
+ .pareja{flex-direction:column}.pareja .c-uno{width:88%}.pareja .c-dos{padding:3rem 0 0}
+ .ultima .c-dos{width:100%;padding-bottom:3rem}
+}
