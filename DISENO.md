@@ -144,3 +144,8 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 
 ## 15. Página de error (`404.html`)
 - El plato partido y una frase con la idea de la web: equivocarse y volver a empezar. Lleva al inicio, a los proyectos y a ¡A jugar!. No aparece en Google.
+
+## 16. Línea temporal (en `/proyectos/a-jugar/`)
+- «Así ha ido creciendo»: una idea por fecha, centrada en el español; el inglés aparece solo como origen, porque la web de hoy es sobre todo de español. Va después del cierre de la historia y antes del apartado de la IA (`.c-linea`).
+- Pareja antes / ahora (`.c-antes`), también en dos columnas en el móvil. La portada antigua sale del historial de `ara-na/juegos` (versión d7de079) y no se retoca.
+- Nada de resultados medidos ni de qué aula eran los primeros alumnos.

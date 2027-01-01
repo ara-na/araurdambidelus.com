@@ -56,3 +56,13 @@
 .c-404 .lead{max-width:26em;margin-bottom:2.4rem}
 .c-404 .c-mano img{width:min(100%,27rem)}
 @media (max-width:720px){.c-404 .c-mano img{width:82%}}
+
+/* Línea temporal de ¡A jugar! y pareja antes / ahora */
+.caso .c-linea{padding:0;margin-top:4.5rem}
+.c-linea h2{font-size:clamp(1.75rem,1.2rem + 2vw,2.7rem);line-height:1.15;margin-bottom:2rem}
+.c-linea ol{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--ink)}
+.c-linea li{display:grid;grid-template-columns:10.5rem 1fr;gap:.2rem 1.5rem;align-items:baseline;border-top:1px solid var(--ink);padding:1.05rem 0 1.15rem}
+.c-linea .fecha{font:500 .95rem/1.4 var(--display)}
+.c-linea li p{margin:0;max-width:30em}
+.c-antes{margin:2.6rem 0 0}
+@media (max-width:720px){.c-linea li{grid-template-columns:1fr}.c-antes{grid-template-columns:1fr 1fr;gap:.9rem}}
