@@ -74,6 +74,7 @@
 .c-entra{grid-column:6/span 7;margin-right:calc(-1*var(--edge))}.c-entra img{display:block;width:100%;height:auto}
 /* tres piezas de un mismo conjunto, a la misma escala y sobre una misma base; en el móvil, la tercera va debajo y más grande */
 .c-tres{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--gutter);align-items:end;margin:clamp(2.5rem,5vw,4.5rem) 0 clamp(3rem,6vw,5rem)}
+.caso aside.quieta{position:static} /* la ficha no baja con el texto: taparía la fila de tres */
 .c-tres img{border-bottom:0;mix-blend-mode:darken}.c-tres figcaption{grid-column:1/-1;margin-top:1.6rem}
 @media (max-width:720px){.c-tres{grid-template-columns:1fr 1fr;row-gap:2.6rem}.c-tres img:nth-of-type(3){grid-column:1/-1}.c-tres figcaption{margin-top:-1.2rem}}
 .c-llana{max-width:26rem;margin:2.4rem 0 1rem}.c-llana img{border-bottom:0}
