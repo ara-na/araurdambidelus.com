@@ -156,3 +156,13 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Animación (`assets/video/collage.mp4` y `.webm`): vídeo de Ara, foto a foto. Cuaderno y piezas recortados sobre marfil, sin mesa; se ha quitado un fotograma deformado. Se mueve solo cuando está a la vista, con botón para pausar, y no arranca si la persona ha pedido menos movimiento.
 - Las descripciones cuentan solo lo que se ve en cada collage.
 - Es un cuaderno personal, no un caso de aula: la etiqueta dice «Práctica diaria · Cuaderno personal», no lleva «Reto» y va la última entre los proyectos.
+
+## 18. Voz (revisión editorial del 2 ene 2027)
+- Idea que une la web: Ara ayuda a empezar. Titular: «Diseño maneras de empezar» · «Jag designar sätt att komma i gång» · «I design ways to begin».
+- Primero la escena, después la idea. En la portada, cada texto se entiende sin haber leído las historias; los ejemplos viven en ellas.
+- Un texto publicado solo se cambia si corrige un dato, añade información que falta o quita una repetición. En caso de empate, se queda el de Ara.
+- Lo no medido se presenta como «observado en el aula». Los términos especializados se explican la primera vez.
+- Se evita: generar aprendizaje, apasionarse, innovar, transformar, reconectar.
+- Nombres fijos: Fresca es «la mascota» (maskoten, mascot); el botón de contacto es «Escríbeme» (Skriv till mig, Write to me); «La colina de Puck».
+- En el móvil, el pie de la foto de apertura va debajo de la línea.
+- Imagen para compartir: `compartir-empezar.jpg`. `compartir-movil.jpg` se conserva para los enlaces ya compartidos.

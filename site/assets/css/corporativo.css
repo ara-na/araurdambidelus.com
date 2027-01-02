@@ -45,6 +45,8 @@ header{border-bottom:1px solid var(--mist);background:var(--ivory)}
 .brand:hover{background:none}
 nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:2rem;font-family:var(--display);font-weight:300;font-size:.95rem}
 nav.main a{background-size:0 1px}
+/* Cinco enlaces: entre móvil y tableta van más juntos */
+@media (min-width:721px) and (max-width:900px){nav.main ul{gap:1rem;font-size:.9rem}header .right{gap:1rem}}
 nav.main a:hover{background-size:100% 2px}
 .lang{display:flex;gap:.25rem}
 .lang :is(button,a){font:500 .72rem var(--display);letter-spacing:.14em;border:0;background:none;color:var(--grey);padding:.4rem .45rem;cursor:pointer;border-bottom:1px solid transparent}
@@ -237,9 +239,10 @@ section+section{border-top:0}
 .profile figure{grid-column:1/span 6}}
 @media (max-width:720px){
   .hero{padding-bottom:0;border-bottom:0}
-  .hero-fig{margin:0;border-bottom:1px solid var(--ink)}
+  .hero-fig{margin:0}
   .hero-fig img{aspect-ratio:auto var(--ar);width:94%;margin-left:auto}
-  .hero-fig figcaption{right:0;bottom:.8rem;width:7.5rem;font-size:.74rem}
+  /* En el móvil el pie va bajo la línea: encima rozaría el brazo */
+  .hero-fig figcaption{position:static;width:auto;border-top:1px solid var(--ink);padding-top:.7rem}
   .hero-text{padding-bottom:0}
   .profile figure{max-width:none;width:88vw;align-self:flex-start}
   .proj .img{height:auto}

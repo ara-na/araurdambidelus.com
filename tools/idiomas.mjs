@@ -20,9 +20,9 @@ const MENU = { es: "Principal", sv: "Huvudmeny", en: "Main" };
 
 const PAGINAS = {
   "/": {
-    es: { desc: "Ara Urdambidelus · Profesora de español y diseñadora de experiencias de aprendizaje.", compartir: "El proceso creativo que genera aprendizaje." },
-    sv: { desc: "Ara Urdambidelus · Spansklärare och designer av lärupplevelser.", compartir: "Den kreativa processen som skapar lärande." },
-    en: { desc: "Ara Urdambidelus · Spanish teacher and learning experience designer.", compartir: "The creative process that generates learning." },
+    es: { desc: "Juegos, proyectos de lectura y clases de arte para que dar el primer paso cueste menos. Ara Urdambidelus, profesora de español en Suecia.", compartir: "Diseño maneras de empezar." },
+    sv: { desc: "Spel, läsprojekt och bildlektioner som gör det första steget lättare. Ara Urdambidelus, spansklärare i Sverige.", compartir: "Jag designar sätt att komma i gång." },
+    en: { desc: "Games, reading projects and art lessons that make the first step easier. Ara Urdambidelus, Spanish teacher in Sweden.", compartir: "I design ways to begin." },
   },
   "/proyectos/a-jugar/": {
     es: { desc: "Cómo nació ¡A jugar!, una web de juegos para perder el miedo a equivocarse en español." },
