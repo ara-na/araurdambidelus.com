@@ -176,6 +176,6 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 ## 19. Posicionamiento (auditoría del 2 ene 2027)
 - La especialidad se lee antes que nada: el rótulo de la apertura dice «Diseño de experiencias de aprendizaje» · «Learning Experience Design» · «Learning experience design». En sueco se deja en inglés porque así lo escriben las ofertas de trabajo en Suecia; la entradilla lo explica con «designer av lärupplevelser».
 - Términos fijos: recursos digitales · digitala lärresurser · digital learning resources. Arte: «PYP (IB)», nunca solo «Bachillerato Internacional», que en español suena a bachillerato.
-- Contacto: lista `.abierta` con lo que Ara acepta (colaboraciones, diseño de aprendizaje, recursos digitales, consultoría, oportunidades). Cada línea describe a quien escribe, no un servicio.
+- Contacto: lista `.abierta` con lo que Ara acepta (colaboraciones, diseño de aprendizaje, recursos digitales, consultoría). Las oportunidades de empleo no se mencionan: decisión de Ara, 2 ene 2027. Cada línea describe a quien escribe, no un servicio.
 - Caso ¡A jugar!: «Lo que vi y lo que decidí» (`.c-decide`) une cada observación del aula con una decisión de diseño. Solo observaciones de Ara y decisiones que se pueden comprobar en los juegos.
 - Botón «Entrar en ¡A jugar!» arriba y al final del caso.
