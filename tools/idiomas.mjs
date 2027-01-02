@@ -18,31 +18,72 @@ const IDIOMAS = ["es", "sv", "en"];
 const LOCALE = { es: "es_ES", sv: "sv_SE", en: "en_GB" };
 const MENU = { es: "Principal", sv: "Huvudmeny", en: "Main" };
 
+// Datos para buscadores (Schema.org). Solo lo que ya se lee en la web: ni cifras ni cargos añadidos.
+const ARA = (l) => ({
+  "@type": "Person", "@id": WEB + "/#ara", name: "Ara Urdambidelus", url: `${WEB}/${l}/`,
+  jobTitle: { es: ["Diseñadora de experiencias de aprendizaje", "Profesora de español"], sv: ["Learning Experience Designer", "Spansklärare"], en: ["Learning experience designer", "Spanish teacher"] }[l],
+  knowsAbout: {
+    es: ["Diseño de experiencias de aprendizaje", "Recursos educativos digitales", "Enseñanza de español como lengua extranjera", "Aprendizaje basado en juegos", "Fomento de la lectura", "Educación artística"],
+    sv: ["Design av lärupplevelser", "Digitala lärresurser", "Undervisning i spanska som främmande språk", "Spelbaserat lärande", "Läsfrämjande", "Bildundervisning"],
+    en: ["Learning experience design", "Digital learning resources", "Teaching Spanish as a foreign language", "Game-based learning", "Reading promotion", "Art education"],
+  }[l],
+  knowsLanguage: ["es", "sv", "en", "de"],
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Universidad de Sevilla" },
+  sameAs: ["https://www.linkedin.com/in/ara-urdan/", "https://www.instagram.com/ara_ahora/"],
+});
+const JUEGOS = (l) => ({
+  "@type": ["WebApplication", "LearningResource"], "@id": WEB + "/ajugar/#app", name: "¡A jugar!", url: WEB + "/ajugar/",
+  applicationCategory: "EducationalApplication", operatingSystem: "Web", isAccessibleForFree: true, inLanguage: IDIOMAS,
+  about: { es: "Español como lengua extranjera", sv: "Spanska som främmande språk", en: "Spanish as a foreign language" }[l],
+  educationalLevel: "A1–A2", typicalAgeRange: "11-16", creator: { "@id": WEB + "/#ara" },
+});
+function datos(ruta, l, url, titulo, imagen) {
+  const m = PAGINAS[ruta], ara = ARA(l);
+  const grafo = ruta === "/" ? [
+    { "@type": "WebSite", "@id": WEB + "/#web", url: WEB + "/", name: "Ara Urdambidelus", inLanguage: IDIOMAS, publisher: { "@id": WEB + "/#ara" } },
+    { "@type": "ProfilePage", url, name: titulo, description: m[l].desc, inLanguage: l, isPartOf: { "@id": WEB + "/#web" }, mainEntity: ara },
+  ] : [
+    { "@type": "Article", headline: titulo, description: m[l].desc, url, mainEntityOfPage: url, image: imagen, inLanguage: l, datePublished: m.fecha, author: ara, ...(m.obra ? { about: m.obra(l) } : {}) },
+    { "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Ara Urdambidelus", item: `${WEB}/${l}/` },
+      { "@type": "ListItem", position: 2, name: titulo, item: url }] },
+  ];
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": grafo }).replace(/</g, "\\u003c");
+}
+
+// titulo: título al compartir · compartir: texto al compartir (si falta, se usa desc) · foto: nombre de
+// la imagen para compartir (assets/img/compartir/NOMBRE-IDIOMA.jpg, hecha con tools/compartir.py) ·
+// alt: clave de la descripción de esa foto · fecha: día de publicación
 const PAGINAS = {
   "/": {
-    es: { desc: "Juegos, proyectos de lectura y clases de arte para que dar el primer paso cueste menos. Ara Urdambidelus, profesora de español en Suecia.", compartir: "Diseño maneras de empezar." },
-    sv: { desc: "Spel, läsprojekt och bildlektioner som gör det första steget lättare. Ara Urdambidelus, spansklärare i Sverige.", compartir: "Jag designar sätt att komma i gång." },
-    en: { desc: "Games, reading projects and art lessons that make the first step easier. Ara Urdambidelus, Spanish teacher in Sweden.", compartir: "I design ways to begin." },
+    foto: "inicio", alt: 3,
+    es: { titulo: "Ara Urdambidelus · Diseño de experiencias de aprendizaje", desc: "Profesora de español y diseñadora de experiencias de aprendizaje en Suecia. Creo juegos, recursos digitales, proyectos de lectura y clases de arte.", compartir: "Diseño maneras de empezar: juegos, recursos digitales, proyectos de lectura y clases de arte." },
+    sv: { titulo: "Ara Urdambidelus · Learning Experience Designer", desc: "Spansklärare och Learning Experience Designer i Sverige. Jag skapar spel, digitala lärresurser, läsprojekt och bildlektioner.", compartir: "Jag designar sätt att komma i gång: spel, digitala lärresurser, läsprojekt och bildlektioner." },
+    en: { titulo: "Ara Urdambidelus · Learning experience design", desc: "Learning experience designer and Spanish teacher in Sweden. I create games, digital learning resources, reading projects and art lessons.", compartir: "I design ways to begin: games, digital learning resources, reading projects and art lessons." },
   },
   "/proyectos/a-jugar/": {
-    es: { desc: "Cómo nació ¡A jugar!, una web de juegos para perder el miedo a equivocarse en español." },
-    sv: { desc: "Så föddes ¡A jugar!: spel för att våga göra fel på spanska." },
-    en: { desc: "How ¡A jugar! was born: games for losing the fear of making mistakes in Spanish." },
+    foto: "a-jugar", alt: "alt", fecha: "2026-12-30", obra: JUEGOS,
+    es: { titulo: "¡A jugar! Las ganas llegan después · Ara Urdambidelus", desc: "Caso de estudio: cómo diseñé ¡A jugar!, una web de juegos para aprender español sin miedo a equivocarse. Del problema en el aula a la versión de hoy." },
+    sv: { titulo: "¡A jugar! Orken kommer sedan · Ara Urdambidelus", desc: "Fallstudie: så designade jag ¡A jugar!, en webbplats med spel för att våga göra fel på spanska. Från problemet i klassrummet till dagens version." },
+    en: { titulo: "¡A jugar! Motivation comes later · Ara Urdambidelus", desc: "Case study: how I designed ¡A jugar!, a website of games for learning Spanish without fear of mistakes. From a classroom problem to today’s version." },
   },
   "/proyectos/lectura/": {
-    es: { desc: "Un proyecto de lectura que salió del aula: álbum ilustrado, narración oral y un árbol convertido en cuento." },
-    sv: { desc: "Ett läsprojekt som lämnade klassrummet: bilderböcker, muntligt berättande och ett träd som blev en saga." },
-    en: { desc: "A reading project that left the classroom: picture books, oral storytelling and a tree turned into a tale." },
+    foto: "lectura", alt: "alt", fecha: "2026-12-31",
+    es: { desc: "Diez años coordinando la lectura de un colegio: álbum ilustrado, narración oral, familias y librerías. Y un árbol que se convirtió en cuento." },
+    sv: { desc: "Tio år som samordnare för läsningen på en skola: bilderböcker, muntligt berättande, familjer och bokhandlar. Och ett träd som blev en saga." },
+    en: { desc: "Ten years coordinating a school’s reading programme: picture books, oral storytelling, families and bookshops. And a tree that became a tale." },
   },
   "/proyectos/manos/": {
-    es: { desc: "Arte y cerámica en el aula: lo que el barro y el horno enseñan sobre aprender." },
-    sv: { desc: "Bild och keramik i klassrummet: vad leran och ugnen lär oss om att lära." },
-    en: { desc: "Art and ceramics in the classroom: what clay and the kiln teach about learning." },
+    foto: "manos", alt: "alt", fecha: "2026-12-31",
+    es: { desc: "Clases de arte en primaria (PYP, IB) y cerámica: lo que el barro, el papel y el horno enseñan sobre empezar, soltar un plan y volver a mirar." },
+    sv: { desc: "Bildlektioner för yngre elever (PYP, IB) och keramik: vad leran, papperet och ugnen lär oss om att börja, släppa en plan och se på nytt." },
+    en: { desc: "Art lessons in the IB Primary Years Programme and ceramics: what clay, paper and the kiln teach about beginning, letting go and looking again." },
   },
   "/proyectos/collages/": {
-    es: { desc: "Un verano, un cuaderno y un collage al día: cien días practicando la atención." },
-    sv: { desc: "En sommar, en skissbok och ett collage om dagen: hundra dagar av att öva uppmärksamhet." },
-    en: { desc: "One summer, one sketchbook and one collage a day: a hundred days of practising attention." },
+    foto: "collages", alt: "alt", fecha: "2027-01-01",
+    es: { desc: "Un verano, un cuaderno y un collage al día: cien días de práctica creativa, empezando sin saber qué va a salir." },
+    sv: { desc: "En sommar, en skissbok och ett collage om dagen: hundra dagar av kreativ praktik, att börja utan att veta vad det ska bli." },
+    en: { desc: "One summer, one sketchbook and one collage a day: a hundred days of creative practice, starting without knowing what will come out." },
   },
 };
 
@@ -111,7 +152,7 @@ try{const p=JSON.parse(sessionStorage.getItem("altura"));sessionStorage.removeIt
 const mb=document.getElementById("menuBtn"),nv=document.getElementById("nav");
 mb.onclick=()=>{const o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",o)};
 nv.querySelectorAll("a").forEach(a=>a.onclick=()=>{nv.classList.remove("open");mb.setAttribute("aria-expanded",false)});
-document.getElementById("anio").textContent=Math.max(2026,new Date().getFullYear());
+document.getElementById("anio").textContent=Math.max(2027,new Date().getFullYear());
 `;
 
 // Código de la dirección sin idioma: ?lang=, lo elegido antes, el navegador (catalán, euskera y gallego → español) o inglés
@@ -124,6 +165,9 @@ l=l||"en";q.delete("lang");var s=q.toString(),d=document.documentElement;
 d.style.visibility="hidden";setTimeout(function(){d.style.visibility=""},3000);
 location.replace("/"+l+location.pathname+(s?"?"+s:"")+location.hash)})();
 </script>`;
+
+const salida = process.argv[2];
+if (!salida) falla("falta la carpeta publicada");
 
 function pagina(fuente, ruta, l, reparto) {
   const { T, ALT, titulo } = textos(fuente);
@@ -158,10 +202,17 @@ function pagina(fuente, ruta, l, reparto) {
     `\n<link rel="canonical" href="${url}">\n` +
     IDIOMAS.map((x) => `<link rel="alternate" hreflang="${x}" href="${WEB}/${x}${ruta}">`).join("\n") +
     `\n<link rel="alternate" hreflang="x-default" href="${WEB}${ruta}">`, "og:url");
-  if (!reparto) { // la dirección general se comparte en inglés, como está en la fuente
-    h = cambia(h, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${escAttr(casa ? "Ara Urdambidelus" : `${T[l].h} · Ara Urdambidelus`)}">`, "og:title");
-    h = cambia(h, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${escAttr(meta[l].compartir || meta[l].desc)}">`, "og:description");
-  }
+  // Al compartir: título, texto, imagen y descripción propios de cada página. La dirección general se comparte en inglés
+  const s = reparto ? "en" : l, imagen = `${WEB}/assets/img/compartir/${meta.foto}-${s}.jpg`;
+  if (!fs.existsSync(path.join(salida, `assets/img/compartir/${meta.foto}-${s}.jpg`))) falla(`${ruta}: falta la imagen para compartir en ${s} (tools/compartir.py)`);
+  const foto = ALT ? ALT[s][meta.alt - 1] : T[s][meta.alt];
+  const og = (campo, v) => { h = cambia(h, new RegExp(`<meta property="og:${campo}" content="[^"]*">`), `<meta property="og:${campo}" content="${escAttr(v)}">`, "og:" + campo); };
+  og("title", meta[s].titulo || `${T[s].h} · Ara Urdambidelus`);
+  og("description", meta[s].compartir || meta[s].desc);
+  og("image", imagen);
+  og("image:alt", foto);
+  if (!reparto) h = cambia(h, /<\/head>/, `<script type="application/ld+json">${datos(ruta, l, url, casa ? titulo(l) : (meta[l].titulo || T[l].h).replace(" · Ara Urdambidelus", ""), imagen)}</script>\n</head>`, "head");
+  h = cambia(h, /<span id="anio">\d{4}<\/span>/, `<span id="anio">${new Date().getFullYear()}</span>`, "año");
   if (reparto) h = cambia(h, /<meta name="viewport"[^>]*>/, `<meta name="viewport" content="width=device-width, initial-scale=1">\n${REPARTO}`, "viewport");
 
   // Menú, selector y enlaces internos
@@ -173,8 +224,6 @@ function pagina(fuente, ruta, l, reparto) {
   return cambia(h, /<script>\s*const T=[\s\S]*?<\/script>/, `<script>\n${CODIGO(l)}</script>`, "script");
 }
 
-const salida = process.argv[2];
-if (!salida) falla("falta la carpeta publicada");
 for (const ruta of Object.keys(PAGINAS)) {
   const f = path.join(salida, ruta, "index.html"), fuente = fs.readFileSync(f, "utf8");
   for (const l of IDIOMAS) {
@@ -183,6 +232,14 @@ for (const ruta of Object.keys(PAGINAS)) {
     fs.writeFileSync(path.join(d, "index.html"), pagina(fuente, ruta, l, false));
   }
   fs.writeFileSync(f, pagina(fuente, ruta, "es", true));
+}
+
+// ¡A jugar! público: la dirección buena es la de esta web, no la de la web de clase (mismo contenido en github.io)
+for (const ruta of OTRAS) {
+  const f = path.join(salida, ruta, "index.html");
+  let h = fs.readFileSync(f, "utf8").replace(/(<meta property="og:[a-z]+" content=")https:\/\/ara-na\.github\.io\/juegos\//g, `$1${WEB}/ajugar/`);
+  if (!h.includes('rel="canonical"')) h = cambia(h, /<\/title>/, `</title>\n<link rel="canonical" href="${WEB}${ruta}">`, "title");
+  fs.writeFileSync(f, h);
 }
 
 const alternas = (ruta) => IDIOMAS.map((x) => `    <xhtml:link rel="alternate" hreflang="${x}" href="${WEB}/${x}${ruta}"/>`).join("\n") +

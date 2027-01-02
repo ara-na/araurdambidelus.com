@@ -14,7 +14,7 @@
 @font-face{font-family:"Andada Pro";src:url(../fonts/andada-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
 
 :root{
-  --white:#FFFFFF; --ivory:#F7F7F3; --mist:#E8EEF2; --ink:#252B31; --grey:#69737D;
+  --white:#FFFFFF; --ivory:#F7F7F3; --mist:#E8EEF2; --ink:#252B31; --grey:#626C76;
   /* Vínculo Fresca: solo en detalles mínimos */
   --lime:#e4f21c; --fuchsia:#ff2fa0; --cyan:#33d4f2;
   --display:"Museo",Georgia,serif; --text:"Andada Pro",Georgia,serif;
@@ -49,7 +49,7 @@ nav.main a{background-size:0 1px}
 @media (min-width:721px) and (max-width:900px){nav.main ul{gap:1rem;font-size:.9rem}header .right{gap:1rem}}
 nav.main a:hover{background-size:100% 2px}
 .lang{display:flex;gap:.25rem}
-.lang :is(button,a){font:500 .72rem var(--display);letter-spacing:.14em;border:0;background:none;color:var(--grey);padding:.4rem .45rem;cursor:pointer;border-bottom:1px solid transparent}
+.lang :is(button,a){font:500 .8rem var(--display);letter-spacing:.14em;border:0;background:none;color:var(--grey);padding:.4rem .45rem;cursor:pointer;border-bottom:1px solid transparent}
 .lang :is([aria-pressed=true],[aria-current]){color:var(--ink);border-bottom-color:var(--ink)}
 .right{display:flex;align-items:center;gap:2rem}
 .menu-btn{display:none;font:300 .95rem var(--display);background:none;border:0;color:var(--ink);cursor:pointer;padding:.4rem 0}
@@ -136,7 +136,7 @@ figure{margin:0}
 .contact .links{grid-column:9/span 4;align-self:end;font-family:var(--display);font-weight:300;font-size:1.15rem}
 .contact .links li{padding:.9rem 0;border-top:1px solid var(--ink);list-style:none}
 .contact .links ul{margin:0;padding:0}
-.contact .links small{display:block;font-weight:500;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-bottom:.15rem}
+.contact .links small{display:block;font-weight:500;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:.15rem}
 .btn{display:inline-block;margin-top:1rem;font-family:var(--display);font-weight:500;font-size:.95rem;padding:.85rem 1.4rem;border:1px solid var(--ink);background:none}
 .btn:hover{background:var(--ink);color:var(--ivory)}
 
@@ -325,12 +325,11 @@ footer{border-top-color:var(--ink)}
 /* Trayectoria */
 .tray{grid-column:1/-1;display:grid;grid-template-columns:subgrid;margin-top:clamp(2.5rem,6vw,5rem);align-items:start}
 .tray-h{grid-column:1/span 4}
-.tray h3{font:300 clamp(1.6rem,1.2rem + 1.4vw,2.3rem)/1.2 var(--display);margin:0 0 1rem}
 .tray-h p{max-width:22em}
 .tray ol{grid-column:6/-1;list-style:none;margin:0;padding:0;border-bottom:1px solid var(--ink)}
 .tray li{display:grid;grid-template-columns:7.5rem 1fr;gap:1.5rem;border-top:1px solid var(--ink);padding:1.1rem 0 1.3rem}
 .tray .y{font:300 .95rem/1.6 var(--display);color:var(--grey);white-space:nowrap}
-.tray h4{font:500 1.02rem/1.4 var(--display);margin:0 0 .25rem}
+.tray h3{font:500 1.02rem/1.4 var(--display);margin:0 0 .25rem}
 .tray li p,.tray-f p{margin:0}
 .tray-f{grid-column:6/-1;display:grid;grid-template-columns:2fr 1fr;gap:1.5rem 2.5rem;margin-top:2rem}
 @media (max-width:900px){.tray{display:block;width:100%}.tray ol{margin-top:2rem}}
@@ -372,3 +371,13 @@ footer{border-top-color:var(--ink)}
 .p-manos .fila,.p-collage .proj-in{display:block}
 .p-manos .meta,.p-collage .meta{margin-top:1.6rem}
 .p-collage .img{height:auto!important}}
+
+/* Acciones de la apertura */
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem 2rem;margin:2rem 0 0}
+.acciones .btn{margin-top:0}
+/* Contacto: a qué está abierta Ara. Misma lista de líneas que Trayectoria */
+.abierta{list-style:none;margin:2.2rem 0 1.4rem;padding:0;border-bottom:1px solid var(--ink)}
+.abierta li{display:grid;grid-template-columns:13.5rem 1fr;gap:.15rem 1.5rem;align-items:baseline;border-top:1px solid var(--ink);padding:.95rem 0 1.05rem}
+.abierta h3{font:500 1.02rem/1.4 var(--display)}
+.abierta p{margin:0}
+@media (max-width:1024px){.abierta li{grid-template-columns:1fr}}

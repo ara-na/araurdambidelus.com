@@ -19,12 +19,12 @@
 | `--white` | #FFFFFF | Superficies puntuales |
 | `--mist` | #E8EEF2 | Separadores finos, fondo de capturas |
 | `--ink` | #252B31 | Texto, líneas de 1 px, botones |
-| `--grey` | #69737D | Rótulos, pies de foto, metadatos |
+| `--grey` | #626C76 | Rótulos, pies de foto, metadatos |
 | `--lime` | #e4f21c | **Solo** en el subrayado del titular principal |
 | `--fuchsia` | #ff2fa0 | **Solo** en el subrayado de enlaces al pasar el ratón |
 | `--cyan` | #33d4f2 | Reservado (sin uso en v1) |
 
-Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris se usa solo para textos secundarios de 13 px o más (AA).
+Contraste: el texto antracita sobre marfil cumple WCAG AAA. El gris (4,98:1) cumple AA en textos secundarios. Nada de texto por debajo de 12,8 px, salvo la firma vertical, que es decorativa.
 
 ## 3. Tipografía
 | Rol | Fuente | Peso | Tamaño |
@@ -126,7 +126,9 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Los recortes se revisan ampliados al 200–300 %, sobre el fondo marfil y sobre un color oscuro, antes de publicar.
 
 ## 12. Imagen para compartir
-- `compartir-movil.jpg` (1200×630, en inglés): la mano con el móvil y ¡A jugar!. La usan todas las páginas. Si cambia, darle un nombre nuevo: WhatsApp y LinkedIn guardan la anterior.
+- Una por página e idioma (1200×630): `assets/img/compartir/NOMBRE-IDIOMA.jpg`. Se hacen con `tools/compartir.py`: nombre arriba, título en Museo 300, categoría abajo y la foto que abre esa página, entrando desde un borde.
+- La dirección sin idioma se comparte con la versión inglesa.
+- Si cambia una ya difundida, darle un nombre nuevo: WhatsApp y LinkedIn guardan la anterior. `compartir-movil.jpg` y `compartir-empezar.jpg` se conservan para los enlaces ya compartidos.
 
 ## 13. Página «Pensar con las manos» (`/proyectos/manos/`)
 - Une arte y cerámica. En la portada tiene una sola tarjeta (`.p-manos`) con el mismo título: banquete a sangre, plato partido y texto.
@@ -138,9 +140,11 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 ## 14. Una dirección por idioma
 - Se edita solo `site/` (fuente única, con los tres idiomas en los diccionarios `T` y `ALT`). Al publicar, `tools/idiomas.mjs` genera `/es/…`, `/sv/…` y `/en/…` con el texto ya fijo, y `sitemap.xml`. No se guardan en el repositorio ni se editan a mano.
 - La dirección sin idioma (`/`, `/proyectos/…`) lleva a cada visitante al suyo: `?lang=`, el elegido antes, el del navegador o inglés. Los enlaces antiguos siguen valiendo.
-- Los títulos salen de cada página. Las descripciones para Google y para compartir están en `PAGINAS`, dentro de `tools/idiomas.mjs`. La imagen para compartir es la misma en los tres.
+- Los títulos salen de cada página. Las descripciones para Google, el título y el texto al compartir están en `PAGINAS`, dentro de `tools/idiomas.mjs`. También salen de ahí los datos para buscadores (Schema.org: quién es Ara, cada caso y ¡A jugar! como recurso gratuito A1–A2).
 - Si falta una traducción, la publicación se detiene y queda en línea la versión anterior.
-- Página nueva: añadirla a `PAGINAS` con sus tres descripciones.
+- Página nueva (un caso o un artículo): 1) copiar una carpeta de `site/proyectos/`; 2) añadirla a `PAGINAS` con sus tres descripciones, la fecha y el nombre de la foto; 3) añadir su tarjeta en `tools/compartir.py` y ejecutarlo; 4) enlazarla desde la portada y desde una historia relacionada. Si falta un texto o una imagen, la publicación se detiene.
+- El año del pie lo escribe el generador en cada publicación diaria.
+- `/ajugar/` y `/ajugar/sobre/` llevan como dirección principal la de esta web, porque el mismo contenido está también en la web de clase.
 
 ## 15. Página de error (`404.html`)
 - El plato partido y una frase con la idea de la web: equivocarse y volver a empezar. Lleva al inicio, a los proyectos y a ¡A jugar!. No aparece en Google.
@@ -168,4 +172,10 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Se evita: generar aprendizaje, apasionarse, innovar, transformar, reconectar.
 - Nombres fijos: Fresca es «la mascota» (maskoten, mascot); el botón de contacto es «Escríbeme» (Skriv till mig, Write to me); «La colina de Puck».
 - En el móvil, el pie de la foto de apertura va debajo de la línea.
-- Imagen para compartir: `compartir-empezar.jpg`. `compartir-movil.jpg` se conserva para los enlaces ya compartidos.
+
+## 19. Posicionamiento (auditoría del 2 ene 2027)
+- La especialidad se lee antes que nada: el rótulo de la apertura dice «Diseño de experiencias de aprendizaje» · «Learning Experience Design» · «Learning experience design». En sueco se deja en inglés porque así lo escriben las ofertas de trabajo en Suecia; la entradilla lo explica con «designer av lärupplevelser».
+- Términos fijos: recursos digitales · digitala lärresurser · digital learning resources. Arte: «PYP (IB)», nunca solo «Bachillerato Internacional», que en español suena a bachillerato.
+- Contacto: lista `.abierta` con lo que Ara acepta (colaboraciones, diseño de aprendizaje, recursos digitales, consultoría, oportunidades). Cada línea describe a quien escribe, no un servicio.
+- Caso ¡A jugar!: «Lo que vi y lo que decidí» (`.c-decide`) une cada observación del aula con una decisión de diseño. Solo observaciones de Ara y decisiones que se pueden comprobar en los juegos.
+- Botón «Entrar en ¡A jugar!» arriba y al final del caso.

@@ -18,8 +18,8 @@
 <meta property="og:url" content="https://araurdambidelus.com/proyectos/lectura/">
 <link rel="preload" href="/assets/fonts/museo-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/andada-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/corporativo.css?v=20270102">
-<link rel="stylesheet" href="/assets/css/caso.css?v=20270102d">
+<link rel="stylesheet" href="/assets/css/corporativo.css?v=20270102e">
+<link rel="stylesheet" href="/assets/css/caso.css?v=20270102e">
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
@@ -50,7 +50,7 @@
   <section class="c-hero"><div class="wrap">
     <div class="c-tit"><a class="volver" href="/#proyectos" data-t="back">Volver a proyectos</a><p class="label"><span data-t="k">Proyecto · Lectura y cultura escolar</span></p>
       <h1><span data-t="h">Un colegio que aprendió a contar historias</span></h1></div>
-    <div class="c-flor"><img src="/assets/img/r-jacaranda-lila.webp" data-ta="alt" alt="Rama de jacaranda cargada de flores lilas, que cuelga desde la derecha." width="1393" height="1794"></div>
+    <div class="c-flor"><img fetchpriority="high" src="/assets/img/r-jacaranda-lila.webp" data-ta="alt" alt="Rama de jacaranda cargada de flores lilas, que cuelga desde la derecha." width="1393" height="1794"></div>
   </div></section>
   <section class="c-cuerpo"><div class="wrap">
     <aside><h2 data-t="f">Ficha del proyecto</h2><dl><div><dt data-t="d1">Reto</dt><dd data-t="v1">Que leer fuera algo que se comparte, dentro y fuera del colegio.</dd></div><div><dt data-t="d5">Cuándo</dt><dd data-t="v5">2010–2020.</dd></div><div><dt data-t="d2">Mi papel</dt><dd data-t="v2">Coordinación del proyecto, identidad visual y campañas de lectura con librerías y editoriales.</dd></div><div><dt data-t="d3">Lo que creamos</dt><dd data-t="v3">La colina de Puck, los premios de narración oral, «Hoy leemos» y «Un bosque viajero».</dd></div><div><dt data-t="d4">Con quién</dt><dd data-t="v4">Niños, familias, docentes, narradores, librerías, editoriales y una escuela bosque de Mallorca.</dd></div></dl></aside>
@@ -61,7 +61,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <span>© <span id="anio">2026</span> Ara Urdambidelus</span>
+    <span>© <span id="anio">2027</span> Ara Urdambidelus</span>
     <span data-t="f1" data-html>Tipografía: Museo, de <a href="https://www.exljbris.com" rel="noopener">exljbris</a> · Andada Pro, de Huerta Tipográfica</span>
   </div>
 </footer>
@@ -88,7 +88,7 @@ const atras=(performance.getEntriesByType("navigation")[0]||{}).type==="back_for
 /* Primer idioma del navegador que tengamos (catalán, euskera y gallego → español); si no hay ninguno, inglés */
 const delNavegador=()=>(navigator.languages||[navigator.language||"en"]).map(x=>x.slice(0,2).toLowerCase()).map(x=>({ca:"es",eu:"es",gl:"es"})[x]||x).find(x=>T[x])||"en";
 setL((atras&&guardado())||q||guardado()||delNavegador());
-document.getElementById("anio").textContent=Math.max(2026,new Date().getFullYear());
+document.getElementById("anio").textContent=Math.max(2027,new Date().getFullYear());
 addEventListener("pageshow",e=>{if(e.persisted&&guardado())setL(guardado())});
 </script>
 </body>
