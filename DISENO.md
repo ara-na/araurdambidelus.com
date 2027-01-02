@@ -155,6 +155,9 @@ Material reservado para esas páginas: la foto del abuelo de Ara y sus amigos so
 - Cada brazo entra desde el borde de la página (`.izq`, `.der`) o cuelga de la línea (`.cuelga`). En el móvil, el cuaderno suelto va primero y la mano queda siempre apoyada en su línea.
 - Animación (`assets/video/collage.mp4` y `.webm`): vídeo de Ara, foto a foto. Cuaderno y piezas recortados sobre marfil, sin mesa; se ha quitado un fotograma deformado. Se mueve solo cuando está a la vista, con botón para pausar, y no arranca si la persona ha pedido menos movimiento.
 - Las descripciones cuentan solo lo que se ve en cada collage.
+- Texto (2 ene 2027): el porqué en palabras de Ara: el horno que falta, los cinco minutos del aula de arte y la regla de las tres piezas. Corto a propósito.
+- «Aquella primera pieza» (`r-collage-primera.webp`): sacada de un vídeo de Ara, enderezada y girada a su posición (apaisada, faro de pie), sin retocar el collage. Las páginas escritas a mano de sus cuadernos son privadas: nunca se publican.
+- Serie de tres (`r-collage-tres-1`, `-2`, `-3`, `.c-tres`): los collages quedan directamente sobre el marfil, sin la página del cuaderno. Misma escala (un ancho de página = un ancho de columna) y misma base. En el móvil, la tercera va debajo y más grande. La luz se iguala con `tools/collage_sobre_marfil.py`; del collage no se toca nada.
 - Es un cuaderno personal, no un caso de aula: la etiqueta dice «Práctica diaria · Cuaderno personal», no lleva «Reto» y va la última entre los proyectos.
 
 ## 18. Voz (revisión editorial del 2 ene 2027)
